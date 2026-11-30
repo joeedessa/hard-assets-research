@@ -1,31 +1,11 @@
 {
   "_meta": {
-    "as_of": "2026-11-28T03:24:47+00:00",
-    "mode": "full",
-    "coverage": "226/226 scanned this pass",
+    "as_of": "2026-11-30T19:45:36+00:00",
+    "mode": "light",
+    "coverage": "1/1 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
-    {
-      "type": "earnings",
-      "tk": "FRO",
-      "name": "Frontline",
-      "d": "2026-11-20",
-      "release": {
-        "when": "pre",
-        "label": "BEFORE THE OPEN · 08:30 EST",
-        "iso": "2026-11-20T13:30+00:00",
-        "tz": "America/New_York"
-      },
-      "reported": {
-        "eps": 2.38,
-        "source": "Yahoo Finance",
-        "fetched": "2026-11-28",
-        "eps_est": 2.26,
-        "surprise_abs": 0.12,
-        "surprise_pct": 5.1
-      }
-    },
     {
       "type": "policy",
       "d": "2026-11-27",
@@ -43,7 +23,40 @@
         "label": "AFTER THE CLOSE · 16:30 GMT",
         "iso": "2026-11-30T16:30+00:00",
         "tz": "Europe/London"
-      }
+      },
+      "wire": [
+        {
+          "t": "Tharisa plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:TIHRF) 2026-11-30 - Seeking Alpha",
+          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzJ5bTE0Sl9KMEN6WnVITkhSUEJFWTdHMWd0ZmFlMmZiMFVpSEVVU1hiTjZtQmtvWTFHeHFvSHJ0TEFtQlpOUmNhXzFuV2RkLVFvc0x4cUtpTVdjZVFTOHpwa0gwLTg1eC1RY3lSZ0E1dWM1YUdiTElkYXY3LWlJZnJSeEx1dl9PemxZUWY2anR5bUJFVWJ0Nk1oZw?oc=5",
+          "s": "Seeking Alpha",
+          "d": "2026-11-30",
+          "cues": []
+        },
+        {
+          "t": "Tharisa Shares Rise 1.8% Following Annual Results, Dividend Increase and Five-Year Platinum Offtake Agreement - Yahoo Finance UK",
+          "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YRVBLak00VFJ5TDBtUm56QUtCSnUyV1Z3YWV1ckZRREYtNmhLcXJ1RFZsTW1sMUJjZU9ZVkNIZ3haeHVwazJXeU50TjJ6ZjVkRjFXTzdPT0l0aXo4a3dQUTRzNHFjb0d3cm5zaFVNd3pzSy03SFQyY3hWNXo?oc=5",
+          "s": "Yahoo Finance UK",
+          "d": "2026-11-30",
+          "cues": [
+            "dividend/buyback"
+          ]
+        },
+        {
+          "t": "Tharisa's FY26 revenue rose 21.2% to $730.5mn - CNBC Africa",
+          "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0YtY091UGg4Q1VrVnRmRGtPR1F6VzhRQXdQRmVjYmNZSmItazBYYmZNUEZVbmkwOTloZ3hqWm5vQV93Yjg2Z29PZmFsbHgzOVdRNmh6dTllMDBUWjZUeWY3NEZMUkNnQ3pNNUQwdkEtNzRtTE5jVDVKcVhOZ0xlYWVJTF9TZ21JckNOZTBhVmo?oc=5",
+          "s": "CNBC Africa",
+          "d": "2026-11-30",
+          "cues": []
+        },
+        {
+          "t": "Higher PGM prices lift Tharisa’s earnings - Business Day",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzVHeU54MEV1MHlyNk1jZ3B6VHJIQTBVTGFCUjJMR0Z6RklNb0kzQTJuLVotVi1HbkFZYkhzT0ltZXA1cVJCTmd4VVRzWkR5Z1cyYUFDZVd0VkVfN2YzdDhTdjBwQjlwYUh5eG9kQ21hWVplN2NjRGs5dE1vN3E3VmxPeFdBNHI5TU5VTWZtbkhJTmRISmhj?oc=5",
+          "s": "Business Day",
+          "d": "2026-11-30",
+          "cues": []
+        }
+      ],
+      "wire_gate": "2026-11-30"
     },
     {
       "type": "earnings",
