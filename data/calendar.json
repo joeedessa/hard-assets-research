@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-02T13:33:34+00:00",
-    "mode": "light",
-    "coverage": "3/3 scanned this pass",
+    "as_of": "2026-12-02T16:55:50+00:00",
+    "mode": "full",
+    "coverage": "226/226 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -12,51 +12,6 @@
       "name": "China US-specific antimony/gallium/germanium ban — suspension expiry",
       "detail": "",
       "tk": null
-    },
-    {
-      "type": "earnings",
-      "tk": "THS.L",
-      "name": "Tharisa",
-      "d": "2026-11-30",
-      "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:30 GMT",
-        "iso": "2026-11-30T16:30+00:00",
-        "tz": "Europe/London"
-      },
-      "wire": [
-        {
-          "t": "Tharisa Shares Rise 1.8% Following Annual Results, Dividend Increase and Five-Year Platinum Offtake Agreement - Yahoo Finance UK",
-          "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YRVBLak00VFJ5TDBtUm56QUtCSnUyV1Z3YWV1ckZRREYtNmhLcXJ1RFZsTW1sMUJjZU9ZVkNIZ3haeHVwazJXeU50TjJ6ZjVkRjFXTzdPT0l0aXo4a3dQUTRzNHFjb0d3cm5zaFVNd3pzSy03SFQyY3hWNXo?oc=5",
-          "s": "Yahoo Finance UK",
-          "d": "2026-11-30",
-          "cues": [
-            "dividend/buyback"
-          ]
-        },
-        {
-          "t": "Tharisa plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:TIHRF) 2026-11-30 - Seeking Alpha",
-          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzJ5bTE0Sl9KMEN6WnVITkhSUEJFWTdHMWd0ZmFlMmZiMFVpSEVVU1hiTjZtQmtvWTFHeHFvSHJ0TEFtQlpOUmNhXzFuV2RkLVFvc0x4cUtpTVdjZVFTOHpwa0gwLTg1eC1RY3lSZ0E1dWM1YUdiTElkYXY3LWlJZnJSeEx1dl9PemxZUWY2anR5bUJFVWJ0Nk1oZw?oc=5",
-          "s": "Seeking Alpha",
-          "d": "2026-11-30",
-          "cues": []
-        },
-        {
-          "t": "Tharisa's FY26 revenue rose 21.2% to $730.5mn - CNBC Africa",
-          "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0YtY091UGg4Q1VrVnRmRGtPR1F6VzhRQXdQRmVjYmNZSmItazBYYmZNUEZVbmkwOTloZ3hqWm5vQV93Yjg2Z29PZmFsbHgzOVdRNmh6dTllMDBUWjZUeWY3NEZMUkNnQ3pNNUQwdkEtNzRtTE5jVDVKcVhOZ0xlYWVJTF9TZ21JckNOZTBhVmo?oc=5",
-          "s": "CNBC Africa",
-          "d": "2026-11-30",
-          "cues": []
-        },
-        {
-          "t": "Tharisa’s underground shift, Zim ramp-up, and chrome outlook - Moneyweb",
-          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ01OaVB3UGhldEV5cDNpNTJrUGZpU2ZIenI4SU00ci0ycjFoTzZYcmpESXpnREZWUzl4Sk1WNWI0NExGcXl4bnpldFplRDRoWXVSVkFaLXFYMkhBMVJTMk1nMUdYR0VETEs0X1NqMWg0eXpoOFB2WFhCb3dvQTZWSjMwaUFPLTVyYnVXelRJSEtneXFfZ1RBNUpLeFhlSl9tX2s3c19BYVRNLXBCeVVlbzFrT29zbjQ?oc=5",
-          "s": "Moneyweb",
-          "d": "2026-12-02",
-          "cues": []
-        }
-      ],
-      "wire_gate": "2026-11-30"
     },
     {
       "type": "earnings",
@@ -78,17 +33,25 @@
           "cues": []
         }
       ],
-      "wire_gate": "2026-12-02"
+      "wire_gate": "2026-12-02",
+      "reported": {
+        "eps": 2.88,
+        "source": "Yahoo Finance",
+        "fetched": "2026-12-02",
+        "eps_est": 2.77,
+        "surprise_abs": 0.11,
+        "surprise_pct": 4.0
+      }
     },
     {
       "type": "earnings",
       "tk": "YCA.L",
       "name": "Yellow Cake plc",
-      "d": "2026-12-03",
+      "d": "2026-12-02",
       "release": {
         "when": "mid",
         "label": "MID-SESSION · 10:00 GMT",
-        "iso": "2026-12-03T10:00+00:00",
+        "iso": "2026-12-02T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -98,9 +61,9 @@
       "name": "TKMS",
       "d": "2026-12-07",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2026-12-07T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2026-12-07T10:00+00:00",
         "tz": "Europe/Berlin"
       }
     },
@@ -142,8 +105,8 @@
       "d": "2027-01-15",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-15T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-15T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -178,8 +141,8 @@
       "d": "2027-01-25",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-25T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-25T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -190,8 +153,8 @@
       "d": "2027-01-26",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-26T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-26T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -201,9 +164,9 @@
       "name": "Southern Copper",
       "d": "2027-01-26",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:00 EST",
-        "iso": "2027-01-26T21:00+00:00",
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 05:00 EST",
+        "iso": "2027-01-26T10:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -261,9 +224,9 @@
       "name": "Sandvik",
       "d": "2027-01-27",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-01-27T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-01-27T10:00+00:00",
         "tz": "Europe/Stockholm"
       }
     },
@@ -297,9 +260,9 @@
       "name": "HD Hyundai Heavy Industries",
       "d": "2027-01-28",
       "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 15:00 KST",
-        "iso": "2027-01-28T06:00+00:00",
+        "when": "post",
+        "label": "AFTER THE CLOSE · 19:00 KST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Asia/Seoul"
       }
     },
@@ -310,8 +273,8 @@
       "d": "2027-01-28",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-28T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -322,8 +285,8 @@
       "d": "2027-01-28",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-28T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -334,8 +297,8 @@
       "d": "2027-01-28",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-28T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -346,8 +309,8 @@
       "d": "2027-01-28",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-28T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -358,8 +321,8 @@
       "d": "2027-01-28",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-01-28T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -369,9 +332,9 @@
       "name": "ABB Power Products",
       "d": "2027-01-28",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-01-28T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Europe/Zurich"
       }
     },
@@ -405,9 +368,9 @@
       "name": "Komatsu",
       "d": "2027-01-28",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:00 EST",
-        "iso": "2027-01-28T21:00+00:00",
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 05:00 EST",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -442,8 +405,8 @@
       "d": "2027-01-28",
       "release": {
         "when": "mid",
-        "label": "MID-SESSION · 16:20 CET",
-        "iso": "2027-01-28T15:20+00:00",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-01-28T10:00+00:00",
         "tz": "Europe/Oslo"
       }
     },
@@ -490,8 +453,8 @@
       "d": "2027-02-02",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-02T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-02T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -502,8 +465,8 @@
       "d": "2027-02-02",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-02T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-02T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -633,9 +596,9 @@
       "name": "Hanwha Ocean",
       "d": "2027-02-03",
       "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 15:00 KST",
-        "iso": "2027-02-03T06:00+00:00",
+        "when": "post",
+        "label": "AFTER THE CLOSE · 19:00 KST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Seoul"
       }
     },
@@ -646,8 +609,8 @@
       "d": "2027-02-03",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-03T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -658,8 +621,8 @@
       "d": "2027-02-03",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-03T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -670,8 +633,8 @@
       "d": "2027-02-03",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-03T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -682,8 +645,8 @@
       "d": "2027-02-03",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-03T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -694,8 +657,8 @@
       "d": "2027-02-03",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-03T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -706,8 +669,8 @@
       "d": "2027-02-03",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-03T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-03T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -838,8 +801,8 @@
       "d": "2027-02-04",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-04T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-04T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -850,8 +813,8 @@
       "d": "2027-02-04",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-04T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-04T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -862,8 +825,8 @@
       "d": "2027-02-04",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-04T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-04T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -874,8 +837,8 @@
       "d": "2027-02-04",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-04T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-04T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -886,8 +849,8 @@
       "d": "2027-02-04",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-04T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-04T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -898,8 +861,8 @@
       "d": "2027-02-04",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-04T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-04T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -970,8 +933,8 @@
       "d": "2027-02-05",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-05T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-05T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -982,8 +945,8 @@
       "d": "2027-02-05",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-05T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-05T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1005,9 +968,9 @@
       "name": "Saab",
       "d": "2027-02-05",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-05T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-05T10:00+00:00",
         "tz": "Europe/Stockholm"
       }
     },
@@ -1018,8 +981,8 @@
       "d": "2027-02-08",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-08T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-08T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1030,8 +993,8 @@
       "d": "2027-02-08",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-08T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-08T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1042,8 +1005,8 @@
       "d": "2027-02-08",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-08T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-08T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1054,8 +1017,8 @@
       "d": "2027-02-08",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-08T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-08T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1078,8 +1041,8 @@
       "d": "2027-02-09",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-09T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-09T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1090,8 +1053,8 @@
       "d": "2027-02-09",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-09T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-09T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1102,8 +1065,8 @@
       "d": "2027-02-09",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-09T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-09T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1114,8 +1077,8 @@
       "d": "2027-02-09",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-09T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-09T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1126,8 +1089,8 @@
       "d": "2027-02-09",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-09T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-09T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1138,8 +1101,8 @@
       "d": "2027-02-09",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-09T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-09T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1198,8 +1161,8 @@
       "d": "2027-02-10",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-10T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-10T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1210,8 +1173,8 @@
       "d": "2027-02-10",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-10T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-10T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1222,8 +1185,8 @@
       "d": "2027-02-10",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-10T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-10T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1234,8 +1197,8 @@
       "d": "2027-02-10",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-10T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-10T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1246,8 +1209,8 @@
       "d": "2027-02-10",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-10T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-10T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1318,8 +1281,8 @@
       "d": "2027-02-10",
       "release": {
         "when": "mid",
-        "label": "MID-SESSION · 16:20 CET",
-        "iso": "2027-02-10T15:20+00:00",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-10T10:00+00:00",
         "tz": "Europe/Oslo"
       }
     },
@@ -1341,9 +1304,9 @@
       "name": "HD Korea Shipbuilding & Offshore",
       "d": "2027-02-11",
       "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 15:00 KST",
-        "iso": "2027-02-11T06:00+00:00",
+        "when": "post",
+        "label": "AFTER THE CLOSE · 19:00 KST",
+        "iso": "2027-02-11T10:00+00:00",
         "tz": "Asia/Seoul"
       }
     },
@@ -1354,8 +1317,8 @@
       "d": "2027-02-11",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-11T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-11T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1377,9 +1340,9 @@
       "name": "Siemens Energy",
       "d": "2027-02-11",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-11T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-11T10:00+00:00",
         "tz": "Europe/Berlin"
       }
     },
@@ -1389,9 +1352,9 @@
       "name": "FLSmidth",
       "d": "2027-02-11",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:00 CET",
-        "iso": "2027-02-11T16:00+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-11T10:00+00:00",
         "tz": "Europe/Copenhagen"
       }
     },
@@ -1426,8 +1389,8 @@
       "d": "2027-02-12",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-12T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-12T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1437,10 +1400,8 @@
       "name": "Ebara",
       "d": "2027-02-12",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-12T06:30+00:00",
-        "tz": "Asia/Tokyo"
+        "when": "unknown",
+        "label": "time unconfirmed"
       }
     },
     {
@@ -1450,8 +1411,8 @@
       "d": "2027-02-12",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-12T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-12T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1462,8 +1423,8 @@
       "d": "2027-02-12",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-12T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-12T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1474,8 +1435,8 @@
       "d": "2027-02-12",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-12T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-12T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1486,8 +1447,8 @@
       "d": "2027-02-12",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-12T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-12T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1498,8 +1459,8 @@
       "d": "2027-02-15",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 15:30 JST",
-        "iso": "2027-02-15T06:30+00:00",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-15T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -1569,9 +1530,9 @@
       "name": "Eramet",
       "d": "2027-02-17",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-17T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-17T10:00+00:00",
         "tz": "Europe/Paris"
       }
     },
@@ -1581,9 +1542,9 @@
       "name": "Glencore",
       "d": "2027-02-17",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:30 GMT",
-        "iso": "2027-02-17T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 10:00 GMT",
+        "iso": "2027-02-17T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -1593,9 +1554,9 @@
       "name": "Glencore",
       "d": "2027-02-17",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:00 EST",
-        "iso": "2027-02-17T21:00+00:00",
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 05:00 EST",
+        "iso": "2027-02-17T10:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -1618,8 +1579,8 @@
       "d": "2027-02-17",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-17T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-17T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -1762,8 +1723,8 @@
       "d": "2027-02-18",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-18T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-18T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -1774,8 +1735,8 @@
       "d": "2027-02-18",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-18T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-18T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -1821,9 +1782,9 @@
       "name": "SBM Offshore",
       "d": "2027-02-18",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-18T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-18T10:00+00:00",
         "tz": "Europe/Amsterdam"
       }
     },
@@ -1833,9 +1794,9 @@
       "name": "Schneider Electric",
       "d": "2027-02-18",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-18T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-18T10:00+00:00",
         "tz": "Europe/Paris"
       }
     },
@@ -1845,9 +1806,9 @@
       "name": "BAE Systems",
       "d": "2027-02-19",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:30 GMT",
-        "iso": "2027-02-19T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 10:00 GMT",
+        "iso": "2027-02-19T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -1881,9 +1842,9 @@
       "name": "Metso",
       "d": "2027-02-19",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 18:30 EET",
-        "iso": "2027-02-19T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 12:00 EET",
+        "iso": "2027-02-19T10:00+00:00",
         "tz": "Europe/Helsinki"
       }
     },
@@ -1893,9 +1854,9 @@
       "name": "Umicore",
       "d": "2027-02-19",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:40 CET",
-        "iso": "2027-02-19T16:40+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-19T10:00+00:00",
         "tz": "Europe/Brussels"
       }
     },
@@ -1906,8 +1867,8 @@
       "d": "2027-02-22",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-22T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-22T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -1942,8 +1903,8 @@
       "d": "2027-02-22",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-22T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-22T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -2001,9 +1962,9 @@
       "name": "Orbia Advance",
       "d": "2027-02-23",
       "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 14:00 CST",
-        "iso": "2027-02-23T20:00+00:00",
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 04:00 CST",
+        "iso": "2027-02-23T10:00+00:00",
         "tz": "America/Mexico_City"
       }
     },
@@ -2025,9 +1986,9 @@
       "name": "AMG Critical Materials",
       "d": "2027-02-24",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-24T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-24T10:00+00:00",
         "tz": "Europe/Amsterdam"
       }
     },
@@ -2073,9 +2034,9 @@
       "name": "E.ON",
       "d": "2027-02-24",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-24T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-24T10:00+00:00",
         "tz": "Europe/Berlin"
       }
     },
@@ -2121,9 +2082,9 @@
       "name": "Nexans",
       "d": "2027-02-24",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-24T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-24T10:00+00:00",
         "tz": "Europe/Paris"
       }
     },
@@ -2157,9 +2118,9 @@
       "name": "Bureau Veritas",
       "d": "2027-02-25",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-25T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-25T10:00+00:00",
         "tz": "Europe/Paris"
       }
     },
@@ -2230,8 +2191,8 @@
       "d": "2027-02-25",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-25T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-25T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -2277,9 +2238,9 @@
       "name": "Prysmian",
       "d": "2027-02-25",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-02-25T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-25T10:00+00:00",
         "tz": "Europe/Rome"
       }
     },
@@ -2326,8 +2287,8 @@
       "d": "2027-02-25",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 16:12 AEDT",
-        "iso": "2027-02-25T05:12+00:00",
+        "label": "AFTER THE CLOSE · 21:00 AEDT",
+        "iso": "2027-02-25T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -2397,9 +2358,9 @@
       "name": "Intertek",
       "d": "2027-03-02",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:30 GMT",
-        "iso": "2027-03-02T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 10:00 GMT",
+        "iso": "2027-03-02T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -2445,9 +2406,9 @@
       "name": "Weir Group",
       "d": "2027-03-04",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:30 GMT",
-        "iso": "2027-03-04T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 10:00 GMT",
+        "iso": "2027-03-04T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -2457,9 +2418,9 @@
       "name": "Saipem",
       "d": "2027-03-09",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-03-09T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-03-09T10:00+00:00",
         "tz": "Europe/Rome"
       }
     },
@@ -2470,8 +2431,8 @@
       "d": "2027-03-10",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 13:30 CST",
-        "iso": "2027-03-10T05:30+00:00",
+        "label": "AFTER THE CLOSE · 18:00 CST",
+        "iso": "2027-03-10T10:00+00:00",
         "tz": "Asia/Taipei"
       }
     },
@@ -2529,9 +2490,9 @@
       "name": "Alphamin Resources",
       "d": "2027-03-11",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:00 EST",
-        "iso": "2027-03-11T21:00+00:00",
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 05:00 EST",
+        "iso": "2027-03-11T10:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -2554,8 +2515,8 @@
       "d": "2027-03-15",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 17:00 EDT",
-        "iso": "2027-03-15T21:00+00:00",
+        "label": "AFTER THE CLOSE · 16:00 EDT",
+        "iso": "2027-03-15T20:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -2565,9 +2526,9 @@
       "name": "Fincantieri",
       "d": "2027-03-22",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2027-03-22T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-03-22T10:00+00:00",
         "tz": "Europe/Rome"
       }
     },
@@ -2578,8 +2539,8 @@
       "d": "2027-03-31",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 17:00 EDT",
-        "iso": "2027-03-31T21:00+00:00",
+        "label": "AFTER THE CLOSE · 16:00 EDT",
+        "iso": "2027-03-31T20:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -2590,8 +2551,8 @@
       "d": "2027-03-31",
       "release": {
         "when": "post",
-        "label": "AFTER THE CLOSE · 17:00 EDT",
-        "iso": "2027-03-31T21:00+00:00",
+        "label": "AFTER THE CLOSE · 16:00 EDT",
+        "iso": "2027-03-31T20:00+00:00",
         "tz": "America/New_York"
       }
     },
@@ -2601,9 +2562,9 @@
       "name": "Orica",
       "d": "2027-05-06",
       "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 15:12 AEST",
-        "iso": "2027-05-06T05:12+00:00",
+        "when": "post",
+        "label": "AFTER THE CLOSE · 20:00 AEST",
+        "iso": "2027-05-06T10:00+00:00",
         "tz": "Australia/Sydney"
       }
     },
@@ -2613,9 +2574,9 @@
       "name": "National Grid",
       "d": "2027-05-13",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 BST",
-        "iso": "2027-05-13T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 BST",
+        "iso": "2027-05-13T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -2637,9 +2598,9 @@
       "name": "Johnson Matthey",
       "d": "2027-05-26",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 BST",
-        "iso": "2027-05-26T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 BST",
+        "iso": "2027-05-26T10:00+00:00",
         "tz": "Europe/London"
       }
     },
