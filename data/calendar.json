@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-01T10:02:38+00:00",
-    "mode": "full",
-    "coverage": "226/226 scanned this pass",
+    "as_of": "2026-12-02T03:38:34+00:00",
+    "mode": "light",
+    "coverage": "3/3 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -26,13 +26,6 @@
       },
       "wire": [
         {
-          "t": "Tharisa plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:TIHRF) 2026-11-30 - Seeking Alpha",
-          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzJ5bTE0Sl9KMEN6WnVITkhSUEJFWTdHMWd0ZmFlMmZiMFVpSEVVU1hiTjZtQmtvWTFHeHFvSHJ0TEFtQlpOUmNhXzFuV2RkLVFvc0x4cUtpTVdjZVFTOHpwa0gwLTg1eC1RY3lSZ0E1dWM1YUdiTElkYXY3LWlJZnJSeEx1dl9PemxZUWY2anR5bUJFVWJ0Nk1oZw?oc=5",
-          "s": "Seeking Alpha",
-          "d": "2026-11-30",
-          "cues": []
-        },
-        {
           "t": "Tharisa Shares Rise 1.8% Following Annual Results, Dividend Increase and Five-Year Platinum Offtake Agreement - Yahoo Finance UK",
           "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YRVBLak00VFJ5TDBtUm56QUtCSnUyV1Z3YWV1ckZRREYtNmhLcXJ1RFZsTW1sMUJjZU9ZVkNIZ3haeHVwazJXeU50TjJ6ZjVkRjFXTzdPT0l0aXo4a3dQUTRzNHFjb0d3cm5zaFVNd3pzSy03SFQyY3hWNXo?oc=5",
           "s": "Yahoo Finance UK",
@@ -42,6 +35,13 @@
           ]
         },
         {
+          "t": "Tharisa plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:TIHRF) 2026-11-30 - Seeking Alpha",
+          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzJ5bTE0Sl9KMEN6WnVITkhSUEJFWTdHMWd0ZmFlMmZiMFVpSEVVU1hiTjZtQmtvWTFHeHFvSHJ0TEFtQlpOUmNhXzFuV2RkLVFvc0x4cUtpTVdjZVFTOHpwa0gwLTg1eC1RY3lSZ0E1dWM1YUdiTElkYXY3LWlJZnJSeEx1dl9PemxZUWY2anR5bUJFVWJ0Nk1oZw?oc=5",
+          "s": "Seeking Alpha",
+          "d": "2026-11-30",
+          "cues": []
+        },
+        {
           "t": "Tharisa's FY26 revenue rose 21.2% to $730.5mn - CNBC Africa",
           "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0YtY091UGg4Q1VrVnRmRGtPR1F6VzhRQXdQRmVjYmNZSmItazBYYmZNUEZVbmkwOTloZ3hqWm5vQV93Yjg2Z29PZmFsbHgzOVdRNmh6dTllMDBUWjZUeWY3NEZMUkNnQ3pNNUQwdkEtNzRtTE5jVDVKcVhOZ0xlYWVJTF9TZ21JckNOZTBhVmo?oc=5",
           "s": "CNBC Africa",
@@ -49,10 +49,10 @@
           "cues": []
         },
         {
-          "t": "Tharisa’s underground shift, Zim ramp-up, and chrome outlook - Moneyweb",
-          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ01OaVB3UGhldEV5cDNpNTJrUGZpU2ZIenI4SU00ci0ycjFoTzZYcmpESXpnREZWUzl4Sk1WNWI0NExGcXl4bnpldFplRDRoWXVSVkFaLXFYMkhBMVJTMk1nMUdYR0VETEs0X1NqMWg0eXpoOFB2WFhCb3dvQTZWSjMwaUFPLTVyYnVXelRJSEtneXFfZ1RBNUpLeFhlSl9tX2s3c19BYVRNLXBCeVVlbzFrT29zbjQ?oc=5",
-          "s": "Moneyweb",
-          "d": "2026-12-01",
+          "t": "Higher PGM prices lift Tharisa’s earnings - Business Day",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzVHeU54MEV1MHlyNk1jZ3B6VHJIQTBVTGFCUjJMR0Z6RklNb0kzQTJuLVotVi1HbkFZYkhzT0ltZXA1cVJCTmd4VVRzWkR5Z1cyYUFDZVd0VkVfN2YzdDhTdjBwQjlwYUh5eG9kQ21hWVplN2NjRGs5dE1vN3E3VmxPeFdBNHI5TU5VTWZtbkhJTmRISmhj?oc=5",
+          "s": "Business Day",
+          "d": "2026-11-30",
           "cues": []
         }
       ],
@@ -64,9 +64,9 @@
       "name": "Aurubis AG",
       "d": "2026-12-02",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 17:30 CET",
-        "iso": "2026-12-02T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2026-12-02T10:00+00:00",
         "tz": "Europe/Berlin"
       }
     },
@@ -76,9 +76,9 @@
       "name": "Yellow Cake plc",
       "d": "2026-12-03",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:30 GMT",
-        "iso": "2026-12-03T16:30+00:00",
+        "when": "mid",
+        "label": "MID-SESSION · 10:00 GMT",
+        "iso": "2026-12-03T10:00+00:00",
         "tz": "Europe/London"
       }
     },
@@ -2606,6 +2606,18 @@
         "when": "post",
         "label": "AFTER THE CLOSE · 17:30 BST",
         "iso": "2027-05-13T16:30+00:00",
+        "tz": "Europe/London"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "THS.L",
+      "name": "Tharisa",
+      "d": "2027-05-20",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 BST",
+        "iso": "2027-05-20T10:00+00:00",
         "tz": "Europe/London"
       }
     },
