@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-02T11:21:35+00:00",
+    "as_of": "2026-12-02T13:33:34+00:00",
     "mode": "light",
     "coverage": "3/3 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -71,27 +71,11 @@
       },
       "wire": [
         {
-          "t": "Aurubis forecasts lower 2026-27 earnings as U.S. plant ramp-up delayed - Yahoo Finance",
-          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnN2MHZYN0RHZ3d6YXdlNWRUVlUydHNEMnY3UldvU1o3UUdoUHJna2tMTm5QSGhVWnhpRVBCWkxyTmtaTGYxM19tajZ4V1NDQTdsMEdHdVYycHl0VWYzY09VZGN5MXdLd0xwc2FYcmpieklETHR2OHdtTEVjUFNrak1aY1AzR3pPeW1GeF9xTkNJNnBYVjFMT0JkWmw?oc=5",
-          "s": "Yahoo Finance",
-          "d": "2026-12-02",
-          "cues": []
-        },
-        {
           "t": "Aurubis forecasts lower 2026-27 earnings as U.S. plant ramp-up delayed - Investing.com",
           "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNDRrVmx3QkliWnhNVmFMSmF4bDJMbmRWOHRqX3NNOWhXdjRtRHZua0x0cC04V0tNMUtxNFdRNVo2REEyWmJSQ1JBU3F3dFdUUnIyQks3b2NEVEFnT05qeWdBU3FPa0ZTQWtjbnRKYjVObkotbTk1T05iUTd4aFUwZjFuMVBUUnJIQ2djbG9LelF3R2tOSmlVX3RZZWZJLVNmbDVlS0lXemdXQVBuLXNCOFdSS0U?oc=5",
           "s": "Investing.com",
           "d": "2026-12-02",
           "cues": []
-        },
-        {
-          "t": "Aurubis closes fiscal year with significant earnings growth and positive free cash flow — highest dividend proposal since IPO - TradingView",
-          "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQ2w3TVFjeWlSbFRCb0d2MkJ1WmJ2VEphNG9vdzVDSFJxSnB4VmJZSkpkY0FyX2hXRmNfQXJWaHNJLS16S0UwcVhubnZ5Q0phTVg4dDByQ2NseTZvTDdENmJxS0pTSFM2Vjh2d2pfc2VxUkVETHRLdjJ1MVJfNFlqUncyTjVxUl9LWFBNUHZHNVhEajRlcXkwdVJXblJ2bVR6cTNDX2tRX3dxM0pkZkx3MlRtaXF6UmpwNlVfbGlEZlRMVVdUM2RwZklpNmo1RTlWeWItMWx5SDc0eGR4UG1oQWJHd3AyZDhHLTNTWndMS2s5bC12X0xrcjVRMnRSMUpzRjBBVnlIM0M?oc=5",
-          "s": "TradingView",
-          "d": "2026-12-02",
-          "cues": [
-            "dividend/buyback"
-          ]
         }
       ],
       "wire_gate": "2026-12-02"
