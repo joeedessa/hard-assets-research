@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-02T03:38:34+00:00",
+    "as_of": "2026-12-02T11:21:35+00:00",
     "mode": "light",
     "coverage": "3/3 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -49,10 +49,10 @@
           "cues": []
         },
         {
-          "t": "Higher PGM prices lift Tharisa’s earnings - Business Day",
-          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzVHeU54MEV1MHlyNk1jZ3B6VHJIQTBVTGFCUjJMR0Z6RklNb0kzQTJuLVotVi1HbkFZYkhzT0ltZXA1cVJCTmd4VVRzWkR5Z1cyYUFDZVd0VkVfN2YzdDhTdjBwQjlwYUh5eG9kQ21hWVplN2NjRGs5dE1vN3E3VmxPeFdBNHI5TU5VTWZtbkhJTmRISmhj?oc=5",
-          "s": "Business Day",
-          "d": "2026-11-30",
+          "t": "Tharisa’s underground shift, Zim ramp-up, and chrome outlook - Moneyweb",
+          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ01OaVB3UGhldEV5cDNpNTJrUGZpU2ZIenI4SU00ci0ycjFoTzZYcmpESXpnREZWUzl4Sk1WNWI0NExGcXl4bnpldFplRDRoWXVSVkFaLXFYMkhBMVJTMk1nMUdYR0VETEs0X1NqMWg0eXpoOFB2WFhCb3dvQTZWSjMwaUFPLTVyYnVXelRJSEtneXFfZ1RBNUpLeFhlSl9tX2s3c19BYVRNLXBCeVVlbzFrT29zbjQ?oc=5",
+          "s": "Moneyweb",
+          "d": "2026-12-02",
           "cues": []
         }
       ],
@@ -68,7 +68,33 @@
         "label": "MID-SESSION · 11:00 CET",
         "iso": "2026-12-02T10:00+00:00",
         "tz": "Europe/Berlin"
-      }
+      },
+      "wire": [
+        {
+          "t": "Aurubis forecasts lower 2026-27 earnings as U.S. plant ramp-up delayed - Yahoo Finance",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnN2MHZYN0RHZ3d6YXdlNWRUVlUydHNEMnY3UldvU1o3UUdoUHJna2tMTm5QSGhVWnhpRVBCWkxyTmtaTGYxM19tajZ4V1NDQTdsMEdHdVYycHl0VWYzY09VZGN5MXdLd0xwc2FYcmpieklETHR2OHdtTEVjUFNrak1aY1AzR3pPeW1GeF9xTkNJNnBYVjFMT0JkWmw?oc=5",
+          "s": "Yahoo Finance",
+          "d": "2026-12-02",
+          "cues": []
+        },
+        {
+          "t": "Aurubis forecasts lower 2026-27 earnings as U.S. plant ramp-up delayed - Investing.com",
+          "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNDRrVmx3QkliWnhNVmFMSmF4bDJMbmRWOHRqX3NNOWhXdjRtRHZua0x0cC04V0tNMUtxNFdRNVo2REEyWmJSQ1JBU3F3dFdUUnIyQks3b2NEVEFnT05qeWdBU3FPa0ZTQWtjbnRKYjVObkotbTk1T05iUTd4aFUwZjFuMVBUUnJIQ2djbG9LelF3R2tOSmlVX3RZZWZJLVNmbDVlS0lXemdXQVBuLXNCOFdSS0U?oc=5",
+          "s": "Investing.com",
+          "d": "2026-12-02",
+          "cues": []
+        },
+        {
+          "t": "Aurubis closes fiscal year with significant earnings growth and positive free cash flow — highest dividend proposal since IPO - TradingView",
+          "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQ2w3TVFjeWlSbFRCb0d2MkJ1WmJ2VEphNG9vdzVDSFJxSnB4VmJZSkpkY0FyX2hXRmNfQXJWaHNJLS16S0UwcVhubnZ5Q0phTVg4dDByQ2NseTZvTDdENmJxS0pTSFM2Vjh2d2pfc2VxUkVETHRLdjJ1MVJfNFlqUncyTjVxUl9LWFBNUHZHNVhEajRlcXkwdVJXblJ2bVR6cTNDX2tRX3dxM0pkZkx3MlRtaXF6UmpwNlVfbGlEZlRMVVdUM2RwZklpNmo1RTlWeWItMWx5SDc0eGR4UG1oQWJHd3AyZDhHLTNTWndMS2s5bC12X0xrcjVRMnRSMUpzRjBBVnlIM0M?oc=5",
+          "s": "TradingView",
+          "d": "2026-12-02",
+          "cues": [
+            "dividend/buyback"
+          ]
+        }
+      ],
+      "wire_gate": "2026-12-02"
     },
     {
       "type": "earnings",
