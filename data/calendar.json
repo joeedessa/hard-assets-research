@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-03T15:19:48+00:00",
+    "as_of": "2026-12-03T17:49:00+00:00",
     "mode": "light",
     "coverage": "2/2 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -60,7 +60,17 @@
         "label": "MID-SESSION · 10:00 GMT",
         "iso": "2026-12-02T10:00+00:00",
         "tz": "Europe/London"
-      }
+      },
+      "wire": [
+        {
+          "t": "REG - Yellow Cake PLC - Interim Report - TradingView",
+          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlRLaGZVWG9CTXZDbE5uQ19vdmdMeEQ0a0pTc1lNOWxpV0VsTzBUdm1UV0t0WWZrdDBwLThtdlI5RUJqXy1iWDg1dHhHcWFRSVBfS0RYYjRkSFAtdUFuampmdlpqZkk0a2JBYmhtS3ZId1JmOHkxamMxaktGODhLYjkxU043SXZuNFJwcWZPQTFoaFVrbWF2eWZ4Z0c2V0I1U1BjRXhXZ09mQUo4UUo4?oc=5",
+          "s": "TradingView",
+          "d": "2026-12-02",
+          "cues": []
+        }
+      ],
+      "wire_gate": "2026-12-02"
     },
     {
       "type": "earnings",
