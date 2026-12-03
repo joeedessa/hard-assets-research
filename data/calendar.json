@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-03T08:19:01+00:00",
+    "as_of": "2026-12-03T15:19:48+00:00",
     "mode": "light",
     "coverage": "2/2 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -799,6 +799,18 @@
         "label": "AFTER THE CLOSE · 16:00 EST",
         "iso": "2027-02-03T21:00+00:00",
         "tz": "America/New_York"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "NDA.DE",
+      "name": "Aurubis AG",
+      "d": "2027-02-04",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-04T10:00+00:00",
+        "tz": "Europe/Berlin"
       }
     },
     {
@@ -2608,6 +2620,18 @@
         "when": "mid",
         "label": "MID-SESSION · 11:00 BST",
         "iso": "2027-05-26T10:00+00:00",
+        "tz": "Europe/London"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "YCA.L",
+      "name": "Yellow Cake plc",
+      "d": "2027-07-15",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 BST",
+        "iso": "2027-07-15T10:00+00:00",
         "tz": "Europe/London"
       }
     },
