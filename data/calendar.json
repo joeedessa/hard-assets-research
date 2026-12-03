@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-02T16:55:50+00:00",
-    "mode": "full",
-    "coverage": "226/226 scanned this pass",
+    "as_of": "2026-12-03T08:19:01+00:00",
+    "mode": "light",
+    "coverage": "2/2 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -26,6 +26,13 @@
       },
       "wire": [
         {
+          "t": "What Aurubis (NDA) Said on Its Q4 Earnings Call - Yahoo Finance",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVSNlI5UlJKQzd4Z1lFZ0FtdHpHOXl3ZjRHblZxVGRKNUtTMEdLbWhLZFppM3lDUVdlRXg5RW5LTU5NaE9XWTVteF91UXBWOWc2NEhqajduZWJTeHl4MUozN1NDb21FcjJBVWlOeHNlTHl1Z0w5S2dLVXlHTV9wb0ZTWWQ5RG5mckJGNXFYcUhLU2J5VGFxZg?oc=5",
+          "s": "Yahoo Finance",
+          "d": "2026-12-02",
+          "cues": []
+        },
+        {
           "t": "Aurubis forecasts lower 2026-27 earnings as U.S. plant ramp-up delayed - Investing.com",
           "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNDRrVmx3QkliWnhNVmFMSmF4bDJMbmRWOHRqX3NNOWhXdjRtRHZua0x0cC04V0tNMUtxNFdRNVo2REEyWmJSQ1JBU3F3dFdUUnIyQks3b2NEVEFnT05qeWdBU3FPa0ZTQWtjbnRKYjVObkotbTk1T05iUTd4aFUwZjFuMVBUUnJIQ2djbG9LelF3R2tOSmlVX3RZZWZJLVNmbDVlS0lXemdXQVBuLXNCOFdSS0U?oc=5",
           "s": "Investing.com",
@@ -37,7 +44,7 @@
       "reported": {
         "eps": 2.88,
         "source": "Yahoo Finance",
-        "fetched": "2026-12-02",
+        "fetched": "2026-12-03",
         "eps_est": 2.77,
         "surprise_abs": 0.11,
         "surprise_pct": 4.0
