@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-03T17:49:00+00:00",
-    "mode": "light",
-    "coverage": "2/2 scanned this pass",
+    "as_of": "2026-12-03T21:04:08+00:00",
+    "mode": "full",
+    "coverage": "226/226 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -12,65 +12,6 @@
       "name": "China US-specific antimony/gallium/germanium ban — suspension expiry",
       "detail": "",
       "tk": null
-    },
-    {
-      "type": "earnings",
-      "tk": "NDA.DE",
-      "name": "Aurubis AG",
-      "d": "2026-12-02",
-      "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 11:00 CET",
-        "iso": "2026-12-02T10:00+00:00",
-        "tz": "Europe/Berlin"
-      },
-      "wire": [
-        {
-          "t": "What Aurubis (NDA) Said on Its Q4 Earnings Call - Yahoo Finance",
-          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFVSNlI5UlJKQzd4Z1lFZ0FtdHpHOXl3ZjRHblZxVGRKNUtTMEdLbWhLZFppM3lDUVdlRXg5RW5LTU5NaE9XWTVteF91UXBWOWc2NEhqajduZWJTeHl4MUozN1NDb21FcjJBVWlOeHNlTHl1Z0w5S2dLVXlHTV9wb0ZTWWQ5RG5mckJGNXFYcUhLU2J5VGFxZg?oc=5",
-          "s": "Yahoo Finance",
-          "d": "2026-12-02",
-          "cues": []
-        },
-        {
-          "t": "Aurubis forecasts lower 2026-27 earnings as U.S. plant ramp-up delayed - Investing.com",
-          "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNDRrVmx3QkliWnhNVmFMSmF4bDJMbmRWOHRqX3NNOWhXdjRtRHZua0x0cC04V0tNMUtxNFdRNVo2REEyWmJSQ1JBU3F3dFdUUnIyQks3b2NEVEFnT05qeWdBU3FPa0ZTQWtjbnRKYjVObkotbTk1T05iUTd4aFUwZjFuMVBUUnJIQ2djbG9LelF3R2tOSmlVX3RZZWZJLVNmbDVlS0lXemdXQVBuLXNCOFdSS0U?oc=5",
-          "s": "Investing.com",
-          "d": "2026-12-02",
-          "cues": []
-        }
-      ],
-      "wire_gate": "2026-12-02",
-      "reported": {
-        "eps": 2.88,
-        "source": "Yahoo Finance",
-        "fetched": "2026-12-03",
-        "eps_est": 2.77,
-        "surprise_abs": 0.11,
-        "surprise_pct": 4.0
-      }
-    },
-    {
-      "type": "earnings",
-      "tk": "YCA.L",
-      "name": "Yellow Cake plc",
-      "d": "2026-12-02",
-      "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 10:00 GMT",
-        "iso": "2026-12-02T10:00+00:00",
-        "tz": "Europe/London"
-      },
-      "wire": [
-        {
-          "t": "REG - Yellow Cake PLC - Interim Report - TradingView",
-          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlRLaGZVWG9CTXZDbE5uQ19vdmdMeEQ0a0pTc1lNOWxpV0VsTzBUdm1UV0t0WWZrdDBwLThtdlI5RUJqXy1iWDg1dHhHcWFRSVBfS0RYYjRkSFAtdUFuampmdlpqZkk0a2JBYmhtS3ZId1JmOHkxamMxaktGODhLYjkxU043SXZuNFJwcWZPQTFoaFVrbWF2eWZ4Z0c2V0I1U1BjRXhXZ09mQUo4UUo4?oc=5",
-          "s": "TradingView",
-          "d": "2026-12-02",
-          "cues": []
-        }
-      ],
-      "wire_gate": "2026-12-02"
     },
     {
       "type": "earnings",
@@ -86,18 +27,6 @@
     },
     {
       "type": "earnings",
-      "tk": "UEC",
-      "name": "Uranium Energy Corp",
-      "d": "2026-12-08",
-      "release": {
-        "when": "pre",
-        "label": "BEFORE THE OPEN · 08:30 EST",
-        "iso": "2026-12-08T13:30+00:00",
-        "tz": "America/New_York"
-      }
-    },
-    {
-      "type": "earnings",
       "tk": "PL",
       "name": "Planet Labs",
       "d": "2026-12-10",
@@ -105,6 +34,18 @@
         "when": "post",
         "label": "AFTER THE CLOSE · 16:00 EST",
         "iso": "2026-12-10T21:00+00:00",
+        "tz": "America/New_York"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "UEC",
+      "name": "Uranium Energy Corp",
+      "d": "2026-12-10",
+      "release": {
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 08:30 EST",
+        "iso": "2026-12-10T13:30+00:00",
         "tz": "America/New_York"
       }
     },
@@ -119,11 +60,11 @@
       "type": "earnings",
       "tk": "6506.JP",
       "name": "Yaskawa Electric",
-      "d": "2027-01-15",
+      "d": "2027-01-08",
       "release": {
         "when": "post",
         "label": "AFTER THE CLOSE · 19:00 JST",
-        "iso": "2027-01-15T10:00+00:00",
+        "iso": "2027-01-08T10:00+00:00",
         "tz": "Asia/Tokyo"
       }
     },
@@ -813,18 +754,6 @@
     },
     {
       "type": "earnings",
-      "tk": "NDA.DE",
-      "name": "Aurubis AG",
-      "d": "2027-02-04",
-      "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 11:00 CET",
-        "iso": "2027-02-04T10:00+00:00",
-        "tz": "Europe/Berlin"
-      }
-    },
-    {
-      "type": "earnings",
       "tk": "4091.JP",
       "name": "Nippon Sanso",
       "d": "2027-02-04",
@@ -941,6 +870,18 @@
         "label": "BEFORE THE OPEN · 08:30 EST",
         "iso": "2027-02-04T13:30+00:00",
         "tz": "America/New_York"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "NDA.DE",
+      "name": "Aurubis AG",
+      "d": "2027-02-04",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-04T10:00+00:00",
+        "tz": "Europe/Berlin"
       }
     },
     {
@@ -1429,8 +1370,10 @@
       "name": "Ebara",
       "d": "2027-02-12",
       "release": {
-        "when": "unknown",
-        "label": "time unconfirmed"
+        "when": "post",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-02-12T10:00+00:00",
+        "tz": "Asia/Tokyo"
       }
     },
     {
@@ -2363,10 +2306,8 @@
       "name": "AES Corporation",
       "d": "2027-03-01",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:00 EST",
-        "iso": "2027-03-01T21:00+00:00",
-        "tz": "America/New_York"
+        "when": "unknown",
+        "label": "time unconfirmed"
       }
     },
     {
