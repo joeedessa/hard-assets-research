@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-03T21:03:21+00:00",
+    "as_of": "2026-12-04T10:44:03+00:00",
     "note": "Equal-weight, price-only, local currency. No rebalancing, dividends or FX conversion.",
     "retrospective_warning": "The trailing table measures how TODAY'S universe performed in the past. It describes COMPOSITION, not forecasting skill, because the conviction and froth tags did not exist for most of that window and 21 of the 71 names were added on 2026-08-05. Only the since-inception tracks test the framework."
   },
@@ -30,13 +30,13 @@
         {
           "label": "COPX — benchmark",
           "n": 1,
-          "si": -18.9,
+          "si": -18.8,
           "bench": true
         },
         {
           "label": "URA — benchmark",
           "n": 1,
-          "si": -44.6,
+          "si": -44.5,
           "bench": true
         },
         {
@@ -55,7 +55,7 @@
         {
           "label": "Insulated (froth 1)",
           "n": 19,
-          "si": -11.7
+          "si": -10.4
         },
         {
           "label": "High froth (froth 3)",
@@ -77,7 +77,7 @@
         {
           "label": "COPX — benchmark",
           "n": 1,
-          "si": -23.4,
+          "si": -23.3,
           "bench": true
         },
         {
@@ -98,16 +98,16 @@
   "retrospective": {
     "label": "Retrospective composition — NOT a track record",
     "mean": {
-      "1m": -0.3,
-      "3m": -13.1,
-      "6m": -11.3,
-      "1y": 17.0
+      "1m": 0.8,
+      "3m": -13.0,
+      "6m": -10.7,
+      "1y": 16.5
     },
     "median": {
-      "1m": -1.0,
-      "3m": -11.9,
-      "6m": -9.6,
-      "1y": 15.1
+      "1m": 0.4,
+      "3m": -12.2,
+      "6m": -9.5,
+      "1y": 14.4
     },
     "top_contributor": {
       "1m": {
@@ -122,13 +122,13 @@
       },
       "6m": {
         "ticker": "6213.TW",
-        "ret": 90.6,
-        "contribution_pp": 0.4
+        "ret": 126.8,
+        "contribution_pp": 0.6
       },
       "1y": {
         "ticker": "6213.TW",
-        "ret": 422.4,
-        "contribution_pp": 1.9
+        "ret": 490.9,
+        "contribution_pp": 2.2
       }
     },
     "benchmarks": {
@@ -140,20 +140,20 @@
       },
       "XLE": {
         "1m": -1.1,
-        "3m": -1.4,
+        "3m": -1.3,
         "6m": 10.4,
         "1y": 40.7
       },
       "COPX": {
-        "1m": -13.7,
+        "1m": -13.6,
         "3m": -29.0,
         "6m": -19.9,
         "1y": -2.0
       },
       "URA": {
-        "1m": -4.4,
+        "1m": -4.3,
         "3m": -32.1,
-        "6m": -31.0,
+        "6m": -30.9,
         "1y": -29.7
       },
       "SPY": {
@@ -164,5 +164,5 @@
       }
     }
   },
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
 }
