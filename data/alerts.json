@@ -1,73 +1,38 @@
 {
   "alerts": [
     {
-      "type": "commodity-move",
-      "tk": null,
-      "label": "REE down 5.4% today",
-      "d1": -5.4,
-      "date": "2026-12-08"
-    },
-    {
-      "type": "equity-move",
-      "tk": "LEU",
-      "label": "LEU ▼ 10.7%",
-      "d1": -10.7,
-      "date": "2026-12-08"
-    },
-    {
       "type": "equity-move",
       "tk": "VGAS",
-      "label": "VGAS ▼ 29.1%",
-      "d1": -29.1,
+      "label": "VGAS ▼ 18.1%",
+      "d1": -18.1,
       "date": "2026-12-08"
     },
     {
       "type": "equity-move",
-      "tk": "AXTI",
-      "label": "AXTI ▼ 8.1%",
-      "d1": -8.1,
+      "tk": "8358.TWO",
+      "label": "8358.TWO ▼ 10.0%",
+      "d1": -10.0,
       "date": "2026-12-08"
     },
     {
       "type": "equity-move",
-      "tk": "VRT",
-      "label": "VRT ▼ 8.8%",
-      "d1": -8.8,
+      "tk": "2383.TW",
+      "label": "2383.TW ▼ 10.0%",
+      "d1": -10.0,
       "date": "2026-12-08"
     },
     {
       "type": "equity-move",
-      "tk": "NB",
-      "label": "NB ▼ 8.4%",
-      "d1": -8.4,
+      "tk": "6213.TW",
+      "label": "6213.TW ▼ 9.9%",
+      "d1": -9.9,
       "date": "2026-12-08"
     },
     {
       "type": "equity-move",
       "tk": "MOD",
-      "label": "MOD ▲ 32.6%",
-      "d1": 32.6,
-      "date": "2026-12-08"
-    },
-    {
-      "type": "equity-move",
-      "tk": "MNTK",
-      "label": "MNTK ▼ 13.0%",
-      "d1": -13.0,
-      "date": "2026-12-08"
-    },
-    {
-      "type": "equity-move",
-      "tk": "BE",
-      "label": "BE ▼ 9.4%",
-      "d1": -9.4,
-      "date": "2026-12-08"
-    },
-    {
-      "type": "equity-move",
-      "tk": "CEPL",
-      "label": "CEPL ▼ 9.8%",
-      "d1": -9.8,
+      "label": "MOD ▲ 9.0%",
+      "d1": 9.0,
       "date": "2026-12-08"
     },
     {
@@ -81,137 +46,137 @@
     {
       "type": "entry-window",
       "tk": "UUUU",
-      "label": "UUUU -79.7% below 52w high — entry window (insulated)",
-      "dd": -79.7,
-      "r1y": -63.7,
+      "label": "UUUU -79.9% below 52w high — entry window (insulated)",
+      "dd": -79.9,
+      "r1y": -64.0,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "NXE",
-      "label": "NXE -48.1% below 52w high — entry window (insulated)",
-      "dd": -48.1,
-      "r1y": -22.7,
+      "label": "NXE -46.6% below 52w high — entry window (insulated)",
+      "dd": -46.6,
+      "r1y": -20.5,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "EME",
-      "label": "EME -30.9% below 52w high — entry window (insulated)",
-      "dd": -30.9,
-      "r1y": 3.8,
+      "label": "EME -31.3% below 52w high — entry window (insulated)",
+      "dd": -31.3,
+      "r1y": 3.2,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "MYRG",
-      "label": "MYRG -44.3% below 52w high — entry window (insulated)",
-      "dd": -44.3,
-      "r1y": 19.6,
+      "label": "MYRG -45.1% below 52w high — entry window (insulated)",
+      "dd": -45.1,
+      "r1y": 18.0,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "ALB",
-      "label": "ALB -60.6% below 52w high — entry window (insulated)",
-      "dd": -60.6,
-      "r1y": -32.9,
+      "label": "ALB -62.7% below 52w high — entry window (insulated)",
+      "dd": -62.7,
+      "r1y": -36.5,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "SQM",
-      "label": "SQM -48.1% below 52w high — entry window (insulated)",
-      "dd": -48.1,
-      "r1y": -17.8,
+      "label": "SQM -49.9% below 52w high — entry window (insulated)",
+      "dd": -49.9,
+      "r1y": -20.6,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "AFMJF",
-      "label": "AFMJF -23.4% below 52w high — entry window (insulated)",
-      "dd": -23.4,
-      "r1y": 18.8,
+      "label": "AFMJF -24.3% below 52w high — entry window (insulated)",
+      "dd": -24.3,
+      "r1y": 17.4,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "WOLF",
-      "label": "WOLF -74.2% below 52w high — entry window (insulated)",
-      "dd": -74.2,
-      "r1y": -17.2,
+      "label": "WOLF -75.0% below 52w high — entry window (insulated)",
+      "dd": -75.0,
+      "r1y": -19.9,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "NOK",
-      "label": "NOK -54.0% below 52w high — entry window (insulated)",
-      "dd": -54.0,
-      "r1y": 26.0,
+      "label": "NOK -53.2% below 52w high — entry window (insulated)",
+      "dd": -53.2,
+      "r1y": 28.3,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "5706.JP",
-      "label": "5706.JP -76.4% below 52w high — entry window (insulated)",
-      "dd": -76.4,
-      "r1y": -29.3,
+      "label": "5706.JP -77.6% below 52w high — entry window (insulated)",
+      "dd": -77.6,
+      "r1y": -32.7,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "8358.TWO",
-      "label": "8358.TWO -58.3% below 52w high — entry window (insulated)",
-      "dd": -58.3,
-      "r1y": 19.6,
+      "label": "8358.TWO -58.7% below 52w high — entry window (insulated)",
+      "dd": -58.7,
+      "r1y": 18.6,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "NTR",
-      "label": "NTR -17.4% below 52w high — entry window (insulated)",
-      "dd": -17.4,
-      "r1y": 17.3,
+      "label": "NTR -18.5% below 52w high — entry window (insulated)",
+      "dd": -18.5,
+      "r1y": 15.8,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "MOS",
-      "label": "MOS -31.7% below 52w high — entry window (insulated)",
-      "dd": -31.7,
-      "r1y": -8.6,
+      "label": "MOS -32.9% below 52w high — entry window (insulated)",
+      "dd": -32.9,
+      "r1y": -10.2,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "CWCO",
-      "label": "CWCO -34.9% below 52w high — entry window (insulated)",
-      "dd": -34.9,
-      "r1y": -25.9,
+      "label": "CWCO -34.2% below 52w high — entry window (insulated)",
+      "dd": -34.2,
+      "r1y": -25.2,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "ARIS",
-      "label": "ARIS -35.0% below 52w high — entry window (insulated)",
-      "dd": -35.0,
-      "r1y": 6.1,
+      "label": "ARIS -35.6% below 52w high — entry window (insulated)",
+      "dd": -35.6,
+      "r1y": 5.1,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "ICL",
-      "label": "ICL -32.2% below 52w high — entry window (insulated)",
-      "dd": -32.2,
-      "r1y": -8.6,
+      "label": "ICL -31.6% below 52w high — entry window (insulated)",
+      "dd": -31.6,
+      "r1y": -7.7,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "SBSW",
-      "label": "SBSW -55.7% below 52w high — entry window (insulated)",
-      "dd": -55.7,
-      "r1y": -25.0,
+      "label": "SBSW -56.1% below 52w high — entry window (insulated)",
+      "dd": -56.1,
+      "r1y": -25.7,
       "date": "2026-12-08"
     },
     {
@@ -225,65 +190,65 @@
     {
       "type": "entry-window",
       "tk": "TFPM",
-      "label": "TFPM -22.2% below 52w high — entry window (insulated)",
-      "dd": -22.2,
-      "r1y": -0.6,
+      "label": "TFPM -21.6% below 52w high — entry window (insulated)",
+      "dd": -21.6,
+      "r1y": 0.2,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "DNN",
-      "label": "DNN -55.6% below 52w high — entry window (insulated)",
-      "dd": -55.6,
-      "r1y": -28.9,
+      "label": "DNN -54.7% below 52w high — entry window (insulated)",
+      "dd": -54.7,
+      "r1y": -27.5,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "TROX",
-      "label": "TROX -78.6% below 52w high — entry window (insulated)",
-      "dd": -78.6,
-      "r1y": -39.7,
+      "label": "TROX -79.8% below 52w high — entry window (insulated)",
+      "dd": -79.8,
+      "r1y": -43.1,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "GLNCY",
-      "label": "GLNCY -27.2% below 52w high — entry window (insulated)",
-      "dd": -27.2,
-      "r1y": 27.4,
+      "label": "GLNCY -26.1% below 52w high — entry window (insulated)",
+      "dd": -26.1,
+      "r1y": 29.4,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "VALE",
-      "label": "VALE -41.0% below 52w high — entry window (insulated)",
-      "dd": -41.0,
-      "r1y": -13.6,
+      "label": "VALE -41.1% below 52w high — entry window (insulated)",
+      "dd": -41.1,
+      "r1y": -13.8,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "ERA.PA",
-      "label": "ERA.PA -80.3% below 52w high — entry window (insulated)",
-      "dd": -80.3,
-      "r1y": -66.5,
+      "label": "ERA.PA -80.9% below 52w high — entry window (insulated)",
+      "dd": -80.9,
+      "r1y": -67.6,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "NEXA",
-      "label": "NEXA -32.9% below 52w high — entry window (insulated)",
-      "dd": -32.9,
-      "r1y": 51.4,
+      "label": "NEXA -36.6% below 52w high — entry window (insulated)",
+      "dd": -36.6,
+      "r1y": 42.9,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "NB",
-      "label": "NB -70.3% below 52w high — entry window (insulated)",
-      "dd": -70.3,
-      "r1y": -65.5,
+      "label": "NB -71.4% below 52w high — entry window (insulated)",
+      "dd": -71.4,
+      "r1y": -66.8,
       "date": "2026-12-08"
     },
     {
@@ -305,49 +270,57 @@
     {
       "type": "entry-window",
       "tk": "AMG.AS",
-      "label": "AMG.AS -47.8% below 52w high — entry window (insulated)",
-      "dd": -47.8,
-      "r1y": -18.5,
+      "label": "AMG.AS -49.4% below 52w high — entry window (insulated)",
+      "dd": -49.4,
+      "r1y": -20.9,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "THS.L",
-      "label": "THS.L -33.8% below 52w high — entry window (insulated)",
-      "dd": -33.8,
-      "r1y": 3.2,
+      "label": "THS.L -33.5% below 52w high — entry window (insulated)",
+      "dd": -33.5,
+      "r1y": 3.7,
+      "date": "2026-12-08"
+    },
+    {
+      "type": "entry-window",
+      "tk": "ORBIA.MX",
+      "label": "ORBIA.MX -18.6% below 52w high — entry window (insulated)",
+      "dd": -18.6,
+      "r1y": 19.3,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "RIO",
-      "label": "RIO -27.1% below 52w high — entry window (insulated)",
-      "dd": -27.1,
-      "r1y": 15.0,
+      "label": "RIO -27.0% below 52w high — entry window (insulated)",
+      "dd": -27.0,
+      "r1y": 15.1,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "SLNG",
-      "label": "SLNG -43.9% below 52w high — entry window (insulated)",
-      "dd": -43.9,
-      "r1y": -25.7,
+      "label": "SLNG -44.8% below 52w high — entry window (insulated)",
+      "dd": -44.8,
+      "r1y": -26.9,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "GNRC",
-      "label": "GNRC -27.3% below 52w high — entry window (insulated)",
-      "dd": -27.3,
-      "r1y": 31.0,
+      "label": "GNRC -27.8% below 52w high — entry window (insulated)",
+      "dd": -27.8,
+      "r1y": 30.1,
       "date": "2026-12-08"
     },
     {
       "type": "entry-window",
       "tk": "IPI",
-      "label": "IPI -36.8% below 52w high — entry window (insulated)",
-      "dd": -36.8,
-      "r1y": 17.9,
+      "label": "IPI -37.3% below 52w high — entry window (insulated)",
+      "dd": -37.3,
+      "r1y": 17.0,
       "date": "2026-12-08"
     },
     {
@@ -362,7 +335,7 @@
       "type": "froth-high",
       "tk": "LIN",
       "label": "LIN within 5% of 52w high — high froth, caution",
-      "dd": -3.9,
+      "dd": -4.4,
       "date": "2026-12-08"
     }
   ],

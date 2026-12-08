@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-08T07:11:46+00:00",
-    "mode": "full",
-    "coverage": "226/226 scanned this pass",
+    "as_of": "2026-12-08T19:07:01+00:00",
+    "mode": "light",
+    "coverage": "1/1 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -26,9 +26,9 @@
           "cues": []
         },
         {
-          "t": "TKMS AG & Co. KGaA I (TKMS.F) Q4 25/26 earnings call transcript - Yahoo Finance",
-          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3NfLXdZX3MyQkVyYm9mZnRPMDRBVGVTY195X2gzMk1JSEloRGlmRmVwdkFiaWRSamg2T1I1aFctTzZEQWtHaDg3Y3plaVJxYVRhTnZvLXRTZTJORmtxTDlvaWZlM1hUdWZkMXFsVzU0SFM5OVlqMmU4eGwzY2VnZE5CUUhRMUdTMk5ISUl0RUV4QQ?oc=5",
-          "s": "Yahoo Finance",
+          "t": "Earnings call transcript: TKMS posts strong Q4 2026 results, shares slip 4% - Investing.com Canada",
+          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSk5COFpENkcxRnk1R29iNHdKN3lScXI3djJsc0NmSUh4Tm1IdzBnREl1bW4xTFhKXzkycWN6UnBLUVdXajRBQ056TmZPMHpHY1hOamxFbjBLYmxwdjhRQU0yNDVLRFlHVUYxR2YtV2ppcFZUY3V4SFRDdFdCd2tQTTlZT0VCWWlPR0hISU5IRTdqQ2NMeDFTRFNtaWxJWXNwNG03UlZycUNVRy10aU12RlN2NjF2S2dWSVdNQzlyejNtdF9IYVJlc3JWVmNadw?oc=5",
+          "s": "Investing.com Canada",
           "d": "2026-12-07",
           "cues": []
         },
@@ -1147,6 +1147,18 @@
         "label": "BEFORE THE OPEN · 08:30 EST",
         "iso": "2027-02-09T13:30+00:00",
         "tz": "America/New_York"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "TKMS.DE",
+      "name": "TKMS",
+      "d": "2027-02-10",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-10T10:00+00:00",
+        "tz": "Europe/Berlin"
       }
     },
     {
