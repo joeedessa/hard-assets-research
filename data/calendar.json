@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-07T20:14:53+00:00",
+    "as_of": "2026-12-08T02:38:03+00:00",
     "mode": "light",
     "coverage": "1/1 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -40,7 +40,15 @@
           "cues": []
         }
       ],
-      "wire_gate": "2026-12-07"
+      "wire_gate": "2026-12-07",
+      "reported": {
+        "eps": 0.9,
+        "source": "Yahoo Finance",
+        "fetched": "2026-12-08",
+        "eps_est": 0.44,
+        "surprise_abs": 0.46,
+        "surprise_pct": 104.5
+      }
     },
     {
       "type": "earnings",
