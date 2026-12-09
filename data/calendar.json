@@ -1,48 +1,11 @@
 {
   "_meta": {
-    "as_of": "2026-12-09T01:39:21+00:00",
-    "mode": "light",
-    "coverage": "3/3 scanned this pass",
+    "as_of": "2026-12-09T06:00:04+00:00",
+    "mode": "full",
+    "coverage": "226/226 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
-    {
-      "type": "earnings",
-      "tk": "TKMS.DE",
-      "name": "TKMS",
-      "d": "2026-12-07",
-      "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 11:00 CET",
-        "iso": "2026-12-07T10:00+00:00",
-        "tz": "Europe/Berlin"
-      },
-      "wire": [
-        {
-          "t": "TKMS AG & Co. KGaA I (TKMS.F) Q4 25/26 earnings call transcript - Yahoo Finance",
-          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3NfLXdZX3MyQkVyYm9mZnRPMDRBVGVTY195X2gzMk1JSEloRGlmRmVwdkFiaWRSamg2T1I1aFctTzZEQWtHaDg3Y3plaVJxYVRhTnZvLXRTZTJORmtxTDlvaWZlM1hUdWZkMXFsVzU0SFM5OVlqMmU4eGwzY2VnZE5CUUhRMUdTMk5ISUl0RUV4QQ?oc=5",
-          "s": "Yahoo Finance",
-          "d": "2026-12-07",
-          "cues": []
-        },
-        {
-          "t": "TKMS targets margin above 7% after record orders and earnings growth - Traders Union",
-          "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXdTZ1F6cEgxZjlZQjctYU9rT09KUEpBSWs1WXpMS1FFdFpiWnl0anVUaHVERjJmMUdOTllwSjBPalhHUThnT1FDcFlYTkFMM0JhWV9jMjJLbm1sSUozTWlfNXZ5TzRHRDg3aTYtNjNRbE1ROGZraklrLThrSkF1NEZidFlZMkJmSjB1R21qOA?oc=5",
-          "s": "Traders Union",
-          "d": "2026-12-07",
-          "cues": []
-        }
-      ],
-      "wire_gate": "2026-12-07",
-      "reported": {
-        "eps": 0.9,
-        "source": "Yahoo Finance",
-        "fetched": "2026-12-09",
-        "eps_est": 0.44,
-        "surprise_abs": 0.46,
-        "surprise_pct": 104.5
-      }
-    },
     {
       "type": "earnings",
       "tk": "PL",
@@ -1144,18 +1107,6 @@
     },
     {
       "type": "earnings",
-      "tk": "TKMS.DE",
-      "name": "TKMS",
-      "d": "2027-02-10",
-      "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 11:00 CET",
-        "iso": "2027-02-10T10:00+00:00",
-        "tz": "Europe/Berlin"
-      }
-    },
-    {
-      "type": "earnings",
       "tk": "1963.JP",
       "name": "JGC Holdings",
       "d": "2027-02-10",
@@ -1284,6 +1235,18 @@
         "label": "MID-SESSION · 11:00 CET",
         "iso": "2027-02-10T10:00+00:00",
         "tz": "Europe/Oslo"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "TKMS.DE",
+      "name": "TKMS",
+      "d": "2027-02-10",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 11:00 CET",
+        "iso": "2027-02-10T10:00+00:00",
+        "tz": "Europe/Berlin"
       }
     },
     {
