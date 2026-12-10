@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-10T06:05:08+00:00",
-    "mode": "light",
-    "coverage": "2/2 scanned this pass",
+    "as_of": "2026-12-10T09:52:04+00:00",
+    "mode": "full",
+    "coverage": "226/226 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -19,11 +19,27 @@
       },
       "wire": [
         {
+          "t": "Planet Labs earnings test whether the stock's 39% slide went too far - Startup Fortune",
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVG04Q2N0VElGSkVHNE95UXN2NGNWWlRQTkV0ZDdvSHRNcEZ4dnJrVjM1M0NPZ24wS09IR1FXM3R1SFpZamg3eUZoekxSYUVmNFNGOUhqbFBpNFBLeFlEWFFKNEM4VDVuQmkyc2xhYVNKV3c5YVB4Y3RBV0JPNG8xbzE3aDJCWFdYSUpTOXBpNERqNGp3V2dHSG5n?oc=5",
+          "s": "Startup Fortune",
+          "d": "2026-12-10",
+          "cues": []
+        },
+        {
           "t": "Costco, Ciena, Planet Labs, and more set to report earnings Thursday - Investing.com",
           "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRU5pU0FUNEdNOGwxYlpCQzZiV1pZOTIzRXQ0U1RUN2U4cGthLTc1b3d2RllUemFuSUpNay13YV9BNlJBbk5vamtrMXdaTXJvTEszRDhGTy1sV1Rzb3l4aWt2ZnJndnJZdXlfY3hsTXhRbmpsY3JPVE5KalZ6SHMtcWdvZ04taWwtMERVTndRRXVWa0FvMERvWWFfLVBjd0VrNGpWVkZNNjFnVzZfN1FDOFJjY1JCMGs4UTlRRVNwY0VLb1NjS3c?oc=5",
           "s": "Investing.com",
           "d": "2026-12-10",
           "cues": []
+        },
+        {
+          "t": "Planet Labs PBC Q3 2027 Earnings Date and Estimates - MarketBeat",
+          "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOajVvMHJ6UGJidTd1UFZoT2RNdEo0Wm93akF1a0x6N2t6MlBTS2RhM1JEME82cEw5cWhiUW5NeUk3akJsbVFTVUNveWIxd3J0MDk3X0Zzb1FrWmlydVlhTGE1NEtBMTZ4TnJxaDNaTTBOWGpvRDF3U1dkc1lNMG9kLVVKZw?oc=5",
+          "s": "MarketBeat",
+          "d": "2026-12-10",
+          "cues": [
+            "beat"
+          ]
         }
       ],
       "wire_gate": "2026-12-10"
