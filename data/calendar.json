@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-09T21:46:15+00:00",
+    "as_of": "2026-12-10T03:43:41+00:00",
     "mode": "light",
     "coverage": "2/2 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -16,7 +16,17 @@
         "label": "AFTER THE CLOSE · 16:00 EST",
         "iso": "2026-12-10T21:00+00:00",
         "tz": "America/New_York"
-      }
+      },
+      "wire": [
+        {
+          "t": "Costco, Ciena, Planet Labs, and more set to report earnings Thursday - Investing.com",
+          "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRU5pU0FUNEdNOGwxYlpCQzZiV1pZOTIzRXQ0U1RUN2U4cGthLTc1b3d2RllUemFuSUpNay13YV9BNlJBbk5vamtrMXdaTXJvTEszRDhGTy1sV1Rzb3l4aWt2ZnJndnJZdXlfY3hsTXhRbmpsY3JPVE5KalZ6SHMtcWdvZ04taWwtMERVTndRRXVWa0FvMERvWWFfLVBjd0VrNGpWVkZNNjFnVzZfN1FDOFJjY1JCMGs4UTlRRVNwY0VLb1NjS3c?oc=5",
+          "s": "Investing.com",
+          "d": "2026-12-10",
+          "cues": []
+        }
+      ],
+      "wire_gate": "2026-12-10"
     },
     {
       "type": "earnings",
