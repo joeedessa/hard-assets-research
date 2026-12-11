@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-11T06:12:20+00:00",
+    "as_of": "2026-12-11T07:55:11+00:00",
     "mode": "light",
     "coverage": "2/2 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -17,6 +17,37 @@
         "iso": "2026-12-10T21:00+00:00",
         "tz": "America/New_York"
       },
+      "wire": [
+        {
+          "t": "Planet Labs PBC Q3 Earnings Call Highlights - Yahoo Finance",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSF81b3FBUzNRWkEzbnIzWDVmc2hGOWNFWVZCek9tSVl4YmpibFNFQkxNeWxSNE9QbXpVb09sRG9ST2ZkSk5MWWJ0Q2xmcFJEbXYxaXJfLWc2RW9RVzU5WWozYnlMTUZ6VXN3dG02TTZqUU5PR3NHNHY3ZzJYTF91bHQxZks2Mm9tUnRWSTZDWFhsclRKWkI0?oc=5",
+          "s": "Yahoo Finance",
+          "d": "2026-12-11",
+          "cues": []
+        },
+        {
+          "t": "Planet Labs (PL) Q3 2027 Earnings Call Transcript - The Globe and Mail",
+          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTl4TVl5Yi1MOWJPdE9DNFNzYWxyWVZmVlBPRnFDQzQtR1ZKQmh3eXBxMXJBQmJ1STJSckU5QnFfcTdUSlVWT0g0LVRqS01JUU9wUGV0Y3dKemIydVNqOWFwc2x3N053Z3Z6ay1KaVVmX0Z2dGtqVy1KbmZhb2l5SjNvQVZOSUNQZHpIR01saExraFZyeDFjakhaVmdVMU81SjhDc2dMbnZ4enNFZ3BpWHpmQ2hOekIzM3ZPUHE2VjV4UlF3Sk9BZTdfMWNhUQ?oc=5",
+          "s": "The Globe and Mail",
+          "d": "2026-12-11",
+          "cues": []
+        },
+        {
+          "t": "Planet Labs Stock Surges Ahead of Q3 Earnings: What You Should Know - Benzinga",
+          "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0Vqc0xjVTdrZ3dwWFNvQUF4RWlrUE9jOTRHLWx4azFGZ3l4RUY0TmM3SFZDUTRqSlRHUjAyRy1EVWlZQ1RVb2NBY282YXBJNHBoemIzMDYtYzlYT0FEb3BQbnp0Y1ZWaUI4SWZ6MU1MMlVJQ0FUbXZVRTZvNHdhd2VSUWwtREZuMUJCWFJ0TGNHQTZNeDZxc0J2UkNxcTUxcnBQSHVRcEVheU5jdHNtV051UjZuU0k1T3g0UXRFM2thVXBJWWc?oc=5",
+          "s": "Benzinga",
+          "d": "2026-12-10",
+          "cues": []
+        },
+        {
+          "t": "Planet Labs PBC 2027 Q3 - Results - Earnings Call Presentation (NYSE:PL) 2026-12-10 - Seeking Alpha",
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlV4SC1WdVV0dUh5R3NFZFB6a3JpMjBkWVgtYlRSUGg1ZWNPTGMzYkZvN2ctZDhuS09tSzY1anlQNVdnbmFtX1NJZUZOcmZaRVdvZEs1UlhrN1FpdmFnUS1pR25BYVVHWDIzVDJuaGV6WmdDd1BzdXhzbDlreFJfald2SVBqQzFvQTVjTUJObzRzNUNYbjBLYVVIcHZCWE1p?oc=5",
+          "s": "Seeking Alpha",
+          "d": "2026-12-11",
+          "cues": []
+        }
+      ],
+      "wire_gate": "2026-12-10",
       "reported": {
         "eps": 0.01,
         "source": "Yahoo Finance",
@@ -46,9 +77,9 @@
           "cues": []
         },
         {
-          "t": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results - PR Newswire",
-          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2h0bmk0eHUwVXpEY2c4M2E3QUNibTZWWHBYeDFpNEd4NmZreFNIbDYtWHRpeDB3bjY0LUlHeU1QMEMwdHZraWxQXzF2MC1iYWdZcnp0RzRNeGdZay1ZTTU0enhwQ1VPTjBuSHIySjRxeXByVGx1Q1M4VHlkSkUwRl81TC1WLW1wSVY5b0RtdkNjWEI5VHE1aGtVRjRHZ0YwQTJVdGp4YjhfTGpsNEs3TmFZT3EtZlp3?oc=5",
-          "s": "PR Newswire",
+          "t": "Uranium Energy Corp (NYSEARCA:UEC) Stock Rises on Production Growth and Unhedged Sales Despite Wider Q1 Loss - ChartMill",
+          "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdV9IQVZLbVJxeWx3QzhMdlhGV0dxSlFVVUVwUk51alFlRTJHMWhvLUg3YmZMbTE0ZzI5LS0xXzUxT0dYNjVJTDZhQVY5MlhfRFltWm1RZnZFMlowbUdwX2ZIVXlac0lQc1Nnb0tjMTN4bUtNQVd5bkFicVlkQVh1ekZFOWdwSFZXV0tsdUVydHJBZjBjTWRMVUIxN05HNUhjOGJ6QWNUdl8wak4xeE9yZkVGYndkSnMtOS1KeW94RmNKV0VDNnVOMXBpVWtMVll0MzI2LXZLa3F2UGpBa2JOaVVRYjBCclY4eVpkaw?oc=5",
+          "s": "ChartMill",
           "d": "2026-12-10",
           "cues": []
         },
@@ -60,9 +91,9 @@
           "cues": []
         },
         {
-          "t": "Uranium Energy Corp (NYSEARCA:UEC) Stock Rises on Production Growth and Unhedged Sales Despite Wider Q1 Loss - ChartMill",
-          "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdV9IQVZLbVJxeWx3QzhMdlhGV0dxSlFVVUVwUk51alFlRTJHMWhvLUg3YmZMbTE0ZzI5LS0xXzUxT0dYNjVJTDZhQVY5MlhfRFltWm1RZnZFMlowbUdwX2ZIVXlac0lQc1Nnb0tjMTN4bUtNQVd5bkFicVlkQVh1ekZFOWdwSFZXV0tsdUVydHJBZjBjTWRMVUIxN05HNUhjOGJ6QWNUdl8wak4xeE9yZkVGYndkSnMtOS1KeW94RmNKV0VDNnVOMXBpVWtMVll0MzI2LXZLa3F2UGpBa2JOaVVRYjBCclY4eVpkaw?oc=5",
-          "s": "ChartMill",
+          "t": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results - PR Newswire",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2h0bmk0eHUwVXpEY2c4M2E3QUNibTZWWHBYeDFpNEd4NmZreFNIbDYtWHRpeDB3bjY0LUlHeU1QMEMwdHZraWxQXzF2MC1iYWdZcnp0RzRNeGdZay1ZTTU0enhwQ1VPTjBuSHIySjRxeXByVGx1Q1M4VHlkSkUwRl81TC1WLW1wSVY5b0RtdkNjWEI5VHE1aGtVRjRHZ0YwQTJVdGp4YjhfTGpsNEs3TmFZT3EtZlp3?oc=5",
+          "s": "PR Newswire",
           "d": "2026-12-10",
           "cues": []
         }
