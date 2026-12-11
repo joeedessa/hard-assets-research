@@ -1,18 +1,18 @@
 {
   "_meta": {
-    "as_of": "2026-12-11T07:55:11+00:00",
+    "as_of": "2026-12-11T10:59:21+00:00",
     "bar": "Only events likely to change an allocation decision today. Market-structure signals are computed from prices and are facts; headline-derived signals are parsed text and are marked unverified. Most days this page should be empty — that is the design.",
     "checks": [
-      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 59/223 down 5%, sector -5.8%",
+      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 58/223 down 5%, sector -5.8%",
       "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 1/223 up 5%, sector -5.8%",
-      "Single-name collapse (any holding −12%+ in a session): 2 found",
-      "Conviction-3 divergence (±8%+ versus the -3.1% universe median): 0 found",
-      "Tracked commodity ±5%+ in a session: 2 of 12 moved",
+      "Single-name collapse (any holding −12%+ in a session): 1 found",
+      "Conviction-3 divergence (±8%+ versus the -3.2% universe median): 0 found",
+      "Tracked commodity ±5%+ in a session: 4 of 12 moved",
       "Spot-versus-equity divergence (>4pt gap on 6 pairs): 1 found",
-      "USD (DXY) ±1%+ in a session: -0.30%",
+      "USD (DXY) ±1%+ in a session: -0.50%",
       "Curve flip into backwardation (front above deferred): 0 of 1 pair flipped",
-      "Producer-country FX ±1.5%+ (5 pairs tracked): 2 moved",
-      "Headline scan across 7 severity categories (3-day window, 8 for solvency/macro/catastrophe): 48 read, 3 outside their window, 0 excluded as undated"
+      "Producer-country FX ±1.5%+ (5 pairs tracked): 1 moved",
+      "Headline scan across 7 severity categories (3-day window, 8 for solvency/macro/catastrophe): 48 read, 2 outside their window, 0 excluded as undated"
     ]
   },
   "state": "critical",
@@ -21,8 +21,8 @@
       "sev": "critical",
       "cat": "deleveraging",
       "measured": true,
-      "t": "Correlated drawdown: 59 of 223 holdings down 5%+ with the sector -5.8%",
-      "ev": "Computed from today's closes. Universe median -3.1%.",
+      "t": "Correlated drawdown: 58 of 223 holdings down 5%+ with the sector -5.8%",
+      "ev": "Computed from today's closes. Universe median -3.2%.",
       "stance": "STAGE",
       "action": "Broad, correlated selling is a liquidity event, not a re-rating of the thesis. Do not catch the knife — publish and work the staged-entry list instead.",
       "tk": [
@@ -45,19 +45,6 @@
       "sev": "critical",
       "cat": "company-critical",
       "measured": true,
-      "t": "NEX.PA -20.6% in a single session",
-      "ev": "Computed from today's close. Conviction 2, froth 2.",
-      "stance": "REVIEW",
-      "action": "Affected names are lower-conviction; watch rather than act.",
-      "tk": [
-        "NEX.PA"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "sev": "critical",
-      "cat": "company-critical",
-      "measured": true,
       "t": "UEC -15.8% in a single session",
       "ev": "Computed from today's close. Conviction 2, froth 2.",
       "stance": "REVIEW",
@@ -65,6 +52,28 @@
       "tk": [
         "UEC"
       ],
+      "date": "2026-12-11"
+    },
+    {
+      "sev": "high",
+      "cat": "commodity",
+      "measured": true,
+      "t": "WTI -5.7% in a session",
+      "ev": "Spot/futures move computed from today's close.",
+      "stance": "MONITOR",
+      "action": "The underlying moved -5.7% while the equities did their own thing. Check whether the equity complex has followed — divergence is the signal, not the move.",
+      "tk": [],
+      "date": "2026-12-11"
+    },
+    {
+      "sev": "high",
+      "cat": "commodity",
+      "measured": true,
+      "t": "Brent -7.6% in a session",
+      "ev": "Spot/futures move computed from today's close.",
+      "stance": "MONITOR",
+      "action": "The underlying moved -7.6% while the equities did their own thing. Check whether the equity complex has followed — divergence is the signal, not the move.",
+      "tk": [],
       "date": "2026-12-11"
     },
     {
@@ -93,7 +102,7 @@
       "sev": "medium",
       "cat": "spot-equity-divergence",
       "measured": true,
-      "t": "Copper +0.5% but its equities -6.0% — a -6.5pt gap",
+      "t": "Copper +1.1% but its equities -6.0% — a -7.1pt gap",
       "ev": "Median of 7 cu holdings against the underlying.",
       "stance": "MONITOR",
       "action": "Equities and the underlying have decoupled. Either the equity market is pricing something the spot is not, or it is wrong — worth knowing which.",
@@ -116,17 +125,6 @@
       "ev": "Producer-currency move computed from today's close.",
       "stance": "MONITOR",
       "action": "A -1.50% move in AUDUSD changes local-currency margins for producers there. A weaker producer currency cuts their costs in USD terms and makes them more willing sellers, which is bearish for the commodity at the margin.",
-      "tk": [],
-      "date": "2026-12-11"
-    },
-    {
-      "sev": "medium",
-      "cat": "producer-fx",
-      "measured": true,
-      "t": "USDBRL +1.80% — Brazilian supply (iron ore, niobium)",
-      "ev": "Producer-currency move computed from today's close.",
-      "stance": "MONITOR",
-      "action": "A +1.80% move in USDBRL changes local-currency margins for producers there. A weaker producer currency cuts their costs in USD terms and makes them more willing sellers, which is bearish for the commodity at the margin.",
       "tk": [],
       "date": "2026-12-11"
     }
