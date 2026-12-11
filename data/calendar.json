@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-10T23:35:22+00:00",
+    "as_of": "2026-12-11T06:12:20+00:00",
     "mode": "light",
     "coverage": "2/2 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
@@ -16,6 +16,14 @@
         "label": "AFTER THE CLOSE · 16:00 EST",
         "iso": "2026-12-10T21:00+00:00",
         "tz": "America/New_York"
+      },
+      "reported": {
+        "eps": 0.01,
+        "source": "Yahoo Finance",
+        "fetched": "2026-12-11",
+        "eps_est": -0.02,
+        "surprise_abs": 0.03,
+        "pct_suppressed": "consensus of -0.02 is too near zero for a percentage to mean anything — the beat/miss is +0.03 per share"
       }
     },
     {
@@ -29,10 +37,41 @@
         "iso": "2026-12-10T13:30+00:00",
         "tz": "America/New_York"
       },
+      "wire": [
+        {
+          "t": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results - Nasdaq",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXBDeU9Rd2F3MDdjbEZkYU9sdHZ2RWFKVEZ3UFl3MnlHNjhWVG9GMmpzbDJJYVRqeGdMaU5ZcnpyQVk0eVR4UXUwTjAyNGY3bG9ROGg0elo5Q054LWtQM1pNN0ZyellsdEEtX3hyOGJpbTNyVGpZMWNOUkc3QlktMGg2TGJIcTEtUE40RHJmNDBkcG01U0xjNw?oc=5",
+          "s": "Nasdaq",
+          "d": "2026-12-10",
+          "cues": []
+        },
+        {
+          "t": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results - PR Newswire",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2h0bmk0eHUwVXpEY2c4M2E3QUNibTZWWHBYeDFpNEd4NmZreFNIbDYtWHRpeDB3bjY0LUlHeU1QMEMwdHZraWxQXzF2MC1iYWdZcnp0RzRNeGdZay1ZTTU0enhwQ1VPTjBuSHIySjRxeXByVGx1Q1M4VHlkSkUwRl81TC1WLW1wSVY5b0RtdkNjWEI5VHE1aGtVRjRHZ0YwQTJVdGp4YjhfTGpsNEs3TmFZT3EtZlp3?oc=5",
+          "s": "PR Newswire",
+          "d": "2026-12-10",
+          "cues": []
+        },
+        {
+          "t": "Uranium Energy Q1 Earnings Call Highlights - Yahoo Finance",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWh3cmd1S1pmT1ppMDlqOWxYckQwRHo2UW83UHFadENVMEhORXBrVU11ajFZb3g2Mi1wUUNtOTlhZFYyV0pfak9YMVhmY1lBSkRKNEFLaUcxamtiam5CZUxob1g3cm5xZEtEOERVSEFkc1N3UmcybDR0bXMwWS14bm1VbmZ1VGU5MU1COXZDazJOdw?oc=5",
+          "s": "Yahoo Finance",
+          "d": "2026-12-10",
+          "cues": []
+        },
+        {
+          "t": "Uranium Energy Corp (NYSEARCA:UEC) Stock Rises on Production Growth and Unhedged Sales Despite Wider Q1 Loss - ChartMill",
+          "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdV9IQVZLbVJxeWx3QzhMdlhGV0dxSlFVVUVwUk51alFlRTJHMWhvLUg3YmZMbTE0ZzI5LS0xXzUxT0dYNjVJTDZhQVY5MlhfRFltWm1RZnZFMlowbUdwX2ZIVXlac0lQc1Nnb0tjMTN4bUtNQVd5bkFicVlkQVh1ekZFOWdwSFZXV0tsdUVydHJBZjBjTWRMVUIxN05HNUhjOGJ6QWNUdl8wak4xeE9yZkVGYndkSnMtOS1KeW94RmNKV0VDNnVOMXBpVWtMVll0MzI2LXZLa3F2UGpBa2JOaVVRYjBCclY4eVpkaw?oc=5",
+          "s": "ChartMill",
+          "d": "2026-12-10",
+          "cues": []
+        }
+      ],
+      "wire_gate": "2026-12-10",
       "reported": {
         "eps": -0.09,
         "source": "Yahoo Finance",
-        "fetched": "2026-12-10",
+        "fetched": "2026-12-11",
         "eps_est": -0.01,
         "surprise_abs": -0.08,
         "pct_suppressed": "consensus of -0.01 is too near zero for a percentage to mean anything — the beat/miss is -0.08 per share"
