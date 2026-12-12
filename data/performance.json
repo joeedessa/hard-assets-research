@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-11T10:58:25+00:00",
+    "as_of": "2026-12-12T11:17:13+00:00",
     "note": "Equal-weight, price-only, local currency. No rebalancing, dividends or FX conversion.",
     "retrospective_warning": "The trailing table measures how TODAY'S universe performed in the past. It describes COMPOSITION, not forecasting skill, because the conviction and froth tags did not exist for most of that window and 21 of the 71 names were added on 2026-08-05. Only the since-inception tracks test the framework."
   },
@@ -18,31 +18,31 @@
         {
           "label": "GSG — benchmark",
           "n": 1,
-          "si": -6.7,
+          "si": -9.4,
           "bench": true
         },
         {
           "label": "XLE — benchmark",
           "n": 1,
-          "si": 5.0,
+          "si": -0.1,
           "bench": true
         },
         {
           "label": "COPX — benchmark",
           "n": 1,
-          "si": -23.4,
+          "si": -23.1,
           "bench": true
         },
         {
           "label": "URA — benchmark",
           "n": 1,
-          "si": -49.5,
+          "si": -49.2,
           "bench": true
         },
         {
           "label": "SPY — benchmark",
           "n": 1,
-          "si": -1.6,
+          "si": -1.4,
           "bench": true
         }
       ]
@@ -55,7 +55,7 @@
         {
           "label": "Insulated (froth 1)",
           "n": 19,
-          "si": -18.4
+          "si": -19.2
         },
         {
           "label": "High froth (froth 3)",
@@ -65,31 +65,31 @@
         {
           "label": "GSG — benchmark",
           "n": 1,
-          "si": 5.3,
+          "si": 2.3,
           "bench": true
         },
         {
           "label": "XLE — benchmark",
           "n": 1,
-          "si": 6.2,
+          "si": 1.1,
           "bench": true
         },
         {
           "label": "COPX — benchmark",
           "n": 1,
-          "si": -27.7,
+          "si": -27.4,
           "bench": true
         },
         {
           "label": "URA — benchmark",
           "n": 1,
-          "si": -33.0,
+          "si": -32.5,
           "bench": true
         },
         {
           "label": "SPY — benchmark",
           "n": 1,
-          "si": -8.6,
+          "si": -8.3,
           "bench": true
         }
       ]
@@ -98,26 +98,26 @@
   "retrospective": {
     "label": "Retrospective composition — NOT a track record",
     "mean": {
-      "1m": -5.6,
-      "3m": -14.2,
-      "6m": -15.1,
-      "1y": 9.1
+      "1m": -5.5,
+      "3m": -14.6,
+      "6m": -15.9,
+      "1y": 7.6
     },
     "median": {
-      "1m": -5.6,
-      "3m": -13.0,
-      "6m": -15.7,
-      "1y": 9.5
+      "1m": -5.7,
+      "3m": -14.0,
+      "6m": -16.1,
+      "1y": 7.1
     },
     "top_contributor": {
       "1m": {
         "ticker": "MOD",
-        "ret": 137.2,
+        "ret": 138.5,
         "contribution_pp": 0.6
       },
       "3m": {
         "ticker": "MOD",
-        "ret": 38.9,
+        "ret": 41.4,
         "contribution_pp": 0.2
       },
       "6m": {
@@ -133,36 +133,36 @@
     },
     "benchmarks": {
       "GSG": {
-        "1m": -5.2,
-        "3m": -12.1,
-        "6m": 4.9,
-        "1y": 37.9
+        "1m": -8.9,
+        "3m": -16.1,
+        "6m": 3.4,
+        "1y": 34.5
       },
       "XLE": {
-        "1m": -2.5,
-        "3m": -3.7,
-        "6m": 8.8,
-        "1y": 37.6
+        "1m": -8.6,
+        "3m": -10.3,
+        "6m": 7.3,
+        "1y": 31.6
       },
       "COPX": {
-        "1m": -17.3,
-        "3m": -29.1,
-        "6m": -29.1,
-        "1y": -8.9
+        "1m": -14.1,
+        "3m": -27.9,
+        "6m": -31.9,
+        "1y": -9.4
       },
       "URA": {
-        "1m": -15.4,
-        "3m": -32.5,
-        "6m": -37.5,
-        "1y": -37.5
+        "1m": -11.4,
+        "3m": -31.4,
+        "6m": -40.3,
+        "1y": -38.7
       },
       "SPY": {
-        "1m": -7.4,
-        "3m": -7.3,
-        "6m": -4.7,
+        "1m": -6.8,
+        "3m": -6.6,
+        "6m": -6.1,
         "1y": 3.4
       }
     }
   },
-  "as_of": "2026-12-11"
+  "as_of": "2026-12-12"
 }
