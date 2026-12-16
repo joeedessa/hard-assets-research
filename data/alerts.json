@@ -2,6 +2,20 @@
   "alerts": [
     {
       "type": "equity-move",
+      "tk": "6213.TW",
+      "label": "6213.TW ▲ 9.9%",
+      "d1": 9.9,
+      "date": "2026-12-16"
+    },
+    {
+      "type": "equity-move",
+      "tk": "PLS.AX",
+      "label": "PLS.AX ▲ 8.1%",
+      "d1": 8.1,
+      "date": "2026-12-16"
+    },
+    {
+      "type": "equity-move",
       "tk": "TROX",
       "label": "TROX ▼ 12.2%",
       "d1": -12.2,
@@ -29,11 +43,18 @@
       "date": "2026-12-16"
     },
     {
+      "type": "equity-move",
+      "tk": "6324.JP",
+      "label": "6324.JP ▲ 14.9%",
+      "d1": 14.9,
+      "date": "2026-12-16"
+    },
+    {
       "type": "entry-window",
       "tk": "LYC.AX",
-      "label": "LYC.AX -32.4% below 52w high — entry window (insulated)",
-      "dd": -32.4,
-      "r1y": 19.5,
+      "label": "LYC.AX -31.7% below 52w high — entry window (insulated)",
+      "dd": -31.7,
+      "r1y": 20.7,
       "date": "2026-12-16"
     },
     {
@@ -87,9 +108,9 @@
     {
       "type": "entry-window",
       "tk": "AFMJF",
-      "label": "AFMJF -30.8% below 52w high — entry window (insulated)",
-      "dd": -30.8,
-      "r1y": 12.1,
+      "label": "AFMJF -29.9% below 52w high — entry window (insulated)",
+      "dd": -29.9,
+      "r1y": 13.6,
       "date": "2026-12-16"
     },
     {
@@ -111,17 +132,17 @@
     {
       "type": "entry-window",
       "tk": "5706.JP",
-      "label": "5706.JP -78.8% below 52w high — entry window (insulated)",
-      "dd": -78.8,
-      "r1y": -30.0,
+      "label": "5706.JP -78.3% below 52w high — entry window (insulated)",
+      "dd": -78.3,
+      "r1y": -28.5,
       "date": "2026-12-16"
     },
     {
       "type": "entry-window",
       "tk": "8358.TWO",
-      "label": "8358.TWO -67.6% below 52w high — entry window (insulated)",
-      "dd": -67.6,
-      "r1y": -8.3,
+      "label": "8358.TWO -63.6% below 52w high — entry window (insulated)",
+      "dd": -63.6,
+      "r1y": 3.1,
       "date": "2026-12-16"
     },
     {
@@ -191,9 +212,9 @@
     {
       "type": "entry-window",
       "tk": "PLS.AX",
-      "label": "PLS.AX -61.2% below 52w high — entry window (insulated)",
-      "dd": -61.2,
-      "r1y": -32.6,
+      "label": "PLS.AX -60.2% below 52w high — entry window (insulated)",
+      "dd": -60.2,
+      "r1y": -30.7,
       "date": "2026-12-16"
     },
     {
@@ -223,9 +244,9 @@
     {
       "type": "entry-window",
       "tk": "GLNCY",
-      "label": "GLNCY -31.9% below 52w high — entry window (insulated)",
-      "dd": -31.9,
-      "r1y": 20.1,
+      "label": "GLNCY -31.5% below 52w high — entry window (insulated)",
+      "dd": -31.5,
+      "r1y": 20.7,
       "date": "2026-12-16"
     },
     {
@@ -263,9 +284,9 @@
     {
       "type": "entry-window",
       "tk": "ILU.AX",
-      "label": "ILU.AX -30.1% below 52w high — entry window (insulated)",
-      "dd": -30.1,
-      "r1y": 11.4,
+      "label": "ILU.AX -29.6% below 52w high — entry window (insulated)",
+      "dd": -29.6,
+      "r1y": 12.2,
       "date": "2026-12-16"
     },
     {
@@ -295,9 +316,9 @@
     {
       "type": "entry-window",
       "tk": "ORBIA.MX",
-      "label": "ORBIA.MX -26.4% below 52w high — entry window (insulated)",
-      "dd": -26.4,
-      "r1y": 9.5,
+      "label": "ORBIA.MX -24.5% below 52w high — entry window (insulated)",
+      "dd": -24.5,
+      "r1y": 12.3,
       "date": "2026-12-16"
     },
     {
