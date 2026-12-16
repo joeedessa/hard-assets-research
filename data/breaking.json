@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "as_of": "2026-12-16T21:25:29+00:00",
+    "as_of": "2026-12-16T22:53:42+00:00",
     "bar": "Only events likely to change an allocation decision today. Market-structure signals are computed from prices and are facts; headline-derived signals are parsed text and are marked unverified. Most days this page should be empty — that is the design.",
     "checks": [
-      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 1/223 down 5%, sector +0.5%",
-      "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 17/223 up 5%, sector +0.5%",
+      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 1/222 down 5%, sector +0.5%",
+      "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 21/222 up 5%, sector +0.5%",
       "Single-name collapse (any holding −12%+ in a session): 0 found",
-      "Conviction-3 divergence (±8%+ versus the +0.0% universe median): 1 found",
+      "Conviction-3 divergence (±8%+ versus the +0.3% universe median): 1 found",
       "Tracked commodity ±5%+ in a session: 0 of 12 moved",
       "Spot-versus-equity divergence (>4pt gap on 6 pairs): 0 found",
       "USD (DXY) ±1%+ in a session: +0.80%",
@@ -21,7 +21,7 @@
       "sev": "high",
       "cat": "divergence",
       "measured": true,
-      "t": "GEV +8.6% against a +0.0% universe median",
+      "t": "GEV +8.6% against a +0.3% universe median",
       "ev": "Divergence is measured against the median so a broad tape does not masquerade as news.",
       "stance": "STOP ADDING",
       "action": "High-froth names are involved (GEV). Entry windows close in a squeeze; do not chase.",
