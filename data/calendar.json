@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-17T20:17:04+00:00",
-    "mode": "light",
-    "coverage": "0/0 scanned this pass",
+    "as_of": "2026-12-18T00:52:16+00:00",
+    "mode": "full",
+    "coverage": "226/226 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -1479,30 +1479,6 @@
     },
     {
       "type": "earnings",
-      "tk": "GLEN.L",
-      "name": "Glencore",
-      "d": "2027-02-17",
-      "release": {
-        "when": "mid",
-        "label": "MID-SESSION · 10:00 GMT",
-        "iso": "2027-02-17T10:00+00:00",
-        "tz": "Europe/London"
-      }
-    },
-    {
-      "type": "earnings",
-      "tk": "GLNCY",
-      "name": "Glencore",
-      "d": "2027-02-17",
-      "release": {
-        "when": "pre",
-        "label": "BEFORE THE OPEN · 05:00 EST",
-        "iso": "2027-02-17T10:00+00:00",
-        "tz": "America/New_York"
-      }
-    },
-    {
-      "type": "earnings",
       "tk": "ICL",
       "name": "ICL Group",
       "d": "2027-02-17",
@@ -1627,10 +1603,8 @@
       "name": "Valaris",
       "d": "2027-02-17",
       "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 16:00 EST",
-        "iso": "2027-02-17T21:00+00:00",
-        "tz": "America/New_York"
+        "when": "unknown",
+        "label": "time unconfirmed"
       }
     },
     {
@@ -1990,6 +1964,30 @@
         "when": "post",
         "label": "AFTER THE CLOSE · 16:00 EST",
         "iso": "2027-02-24T21:00+00:00",
+        "tz": "America/New_York"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "GLEN.L",
+      "name": "Glencore",
+      "d": "2027-02-24",
+      "release": {
+        "when": "mid",
+        "label": "MID-SESSION · 10:00 GMT",
+        "iso": "2027-02-24T10:00+00:00",
+        "tz": "Europe/London"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "GLNCY",
+      "name": "Glencore",
+      "d": "2027-02-24",
+      "release": {
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 05:00 EST",
+        "iso": "2027-02-24T10:00+00:00",
         "tz": "America/New_York"
       }
     },
