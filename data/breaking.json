@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "as_of": "2026-12-22T02:47:28+00:00",
+    "as_of": "2026-12-22T14:39:41+00:00",
     "bar": "Only events likely to change an allocation decision today. Market-structure signals are computed from prices and are facts; headline-derived signals are parsed text and are marked unverified. Most days this page should be empty — that is the design.",
     "checks": [
-      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 2/222 down 5%, sector -0.2%",
-      "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 7/222 up 5%, sector -0.2%",
+      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 6/223 down 5%, sector -1.0%",
+      "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 2/223 up 5%, sector -1.0%",
       "Single-name collapse (any holding −12%+ in a session): 1 found",
-      "Conviction-3 divergence (±8%+ versus the +0.6% universe median): 0 found",
-      "Tracked commodity ±5%+ in a session: 0 of 12 moved",
+      "Conviction-3 divergence (±8%+ versus the -0.1% universe median): 1 found",
+      "Tracked commodity ±5%+ in a session: 1 of 12 moved",
       "Spot-versus-equity divergence (>4pt gap on 6 pairs): 0 found",
       "USD (DXY) ±1%+ in a session: -0.00%",
       "Curve flip into backwardation (front above deferred): 0 of 1 pair flipped",
@@ -21,23 +21,47 @@
       "sev": "critical",
       "cat": "company-critical",
       "measured": true,
-      "t": "VGAS -19.3% in a single session",
-      "ev": "Computed from today's close. Conviction 2, froth 2.",
+      "t": "AXTI -13.8% in a single session",
+      "ev": "Computed from today's close. Conviction 2, froth 1.",
       "stance": "REVIEW",
-      "action": "Affected names are lower-conviction; watch rather than act.",
+      "action": "Insulated names are involved (AXTI). Weakness here is opportunity, not information.",
       "tk": [
-        "VGAS"
+        "AXTI"
       ],
+      "date": "2026-12-22"
+    },
+    {
+      "sev": "high",
+      "cat": "divergence",
+      "measured": true,
+      "t": "MP +9.8% against a -0.1% universe median",
+      "ev": "Divergence is measured against the median so a broad tape does not masquerade as news.",
+      "stance": "THESIS AT RISK",
+      "action": "Top-conviction holdings are named (MP). Confirm the story before changing anything.",
+      "tk": [
+        "MP"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "sev": "high",
+      "cat": "commodity",
+      "measured": true,
+      "t": "REE +9.8% in a session",
+      "ev": "Spot/futures move computed from today's close.",
+      "stance": "REVIEW",
+      "action": "The underlying moved +9.8% while the equities did their own thing. Check whether the equity complex has followed — divergence is the signal, not the move.",
+      "tk": [],
       "date": "2026-12-22"
     },
     {
       "sev": "medium",
       "cat": "producer-fx",
       "measured": true,
-      "t": "USDCLP -2.50% — Chilean supply (copper, lithium)",
+      "t": "USDCLP +2.10% — Chilean supply (copper, lithium)",
       "ev": "Producer-currency move computed from today's close.",
       "stance": "MONITOR",
-      "action": "A -2.50% move in USDCLP changes local-currency margins for producers there. A weaker producer currency cuts their costs in USD terms and makes them more willing sellers, which is bearish for the commodity at the margin.",
+      "action": "A +2.10% move in USDCLP changes local-currency margins for producers there. A weaker producer currency cuts their costs in USD terms and makes them more willing sellers, which is bearish for the commodity at the margin.",
       "tk": [],
       "date": "2026-12-22"
     }
