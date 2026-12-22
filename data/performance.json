@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-19T00:45:07+00:00",
+    "as_of": "2026-12-22T02:46:41+00:00",
     "note": "Equal-weight, price-only, local currency. No rebalancing, dividends or FX conversion.",
     "retrospective_warning": "The trailing table measures how TODAY'S universe performed in the past. It describes COMPOSITION, not forecasting skill, because the conviction and froth tags did not exist for most of that window and 21 of the 71 names were added on 2026-08-05. Only the since-inception tracks test the framework."
   },
@@ -18,31 +18,31 @@
         {
           "label": "GSG — benchmark",
           "n": 1,
-          "si": -6.9,
+          "si": -6.3,
           "bench": true
         },
         {
           "label": "XLE — benchmark",
           "n": 1,
-          "si": 2.0,
+          "si": 3.5,
           "bench": true
         },
         {
           "label": "COPX — benchmark",
           "n": 1,
-          "si": -23.1,
+          "si": -23.3,
           "bench": true
         },
         {
           "label": "URA — benchmark",
           "n": 1,
-          "si": -46.3,
+          "si": -46.4,
           "bench": true
         },
         {
           "label": "SPY — benchmark",
           "n": 1,
-          "si": 1.7,
+          "si": 2.6,
           "bench": true
         }
       ]
@@ -55,7 +55,7 @@
         {
           "label": "Insulated (froth 1)",
           "n": 19,
-          "si": -12.1
+          "si": -12.2
         },
         {
           "label": "High froth (froth 3)",
@@ -65,31 +65,31 @@
         {
           "label": "GSG — benchmark",
           "n": 1,
-          "si": 5.2,
+          "si": 5.8,
           "bench": true
         },
         {
           "label": "XLE — benchmark",
           "n": 1,
-          "si": 3.2,
+          "si": 4.8,
           "bench": true
         },
         {
           "label": "COPX — benchmark",
           "n": 1,
-          "si": -27.4,
+          "si": -27.5,
           "bench": true
         },
         {
           "label": "URA — benchmark",
           "n": 1,
-          "si": -28.7,
+          "si": -28.8,
           "bench": true
         },
         {
           "label": "SPY — benchmark",
           "n": 1,
-          "si": -5.5,
+          "si": -4.6,
           "bench": true
         }
       ]
@@ -98,71 +98,71 @@
   "retrospective": {
     "label": "Retrospective composition — NOT a track record",
     "mean": {
-      "1m": 6.6,
-      "3m": -12.1,
-      "6m": -12.8,
-      "1y": 14.1
+      "1m": 11.5,
+      "3m": -10.3,
+      "6m": -10.7,
+      "1y": 14.0
     },
     "median": {
-      "1m": 4.4,
-      "3m": -10.0,
-      "6m": -12.9,
-      "1y": 10.9
+      "1m": 9.4,
+      "3m": -8.9,
+      "6m": -11.5,
+      "1y": 12.1
     },
     "top_contributor": {
       "1m": {
         "ticker": "MOD",
-        "ret": 87.3,
-        "contribution_pp": 0.4
+        "ret": 102.5,
+        "contribution_pp": 0.5
       },
       "3m": {
         "ticker": "ACM",
-        "ret": 33.1,
+        "ret": 32.8,
         "contribution_pp": 0.1
       },
       "6m": {
         "ticker": "6213.TW",
-        "ret": 69.6,
+        "ret": 63.6,
         "contribution_pp": 0.3
       },
       "1y": {
         "ticker": "6213.TW",
-        "ret": 337.7,
-        "contribution_pp": 1.5
+        "ret": 303.4,
+        "contribution_pp": 1.4
       }
     },
     "benchmarks": {
       "GSG": {
-        "1m": -2.0,
-        "3m": -10.1,
-        "6m": 10.6,
-        "1y": 41.6
+        "1m": -1.1,
+        "3m": -10.9,
+        "6m": 14.1,
+        "1y": 41.1
       },
       "XLE": {
-        "1m": -1.4,
-        "3m": -2.8,
-        "6m": 10.9,
-        "1y": 40.0
+        "1m": 0.7,
+        "3m": -2.3,
+        "6m": 14.5,
+        "1y": 42.1
       },
       "COPX": {
-        "1m": 2.9,
-        "3m": -32.2,
-        "6m": -23.0,
-        "1y": -9.4
+        "1m": 8.1,
+        "3m": -30.0,
+        "6m": -19.3,
+        "1y": -11.1
       },
       "URA": {
-        "1m": 5.7,
-        "3m": -30.7,
-        "6m": -33.5,
-        "1y": -27.8
+        "1m": 13.0,
+        "3m": -27.9,
+        "6m": -32.3,
+        "1y": -30.9
       },
       "SPY": {
-        "1m": 1.6,
-        "3m": -5.9,
-        "6m": -0.6,
+        "1m": 6.4,
+        "3m": -4.4,
+        "6m": 0.3,
         "1y": 8.7
       }
     }
   },
-  "as_of": "2026-12-19"
+  "as_of": "2026-12-22"
 }
