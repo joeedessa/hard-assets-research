@@ -1,10 +1,45 @@
 {
   "alerts": [
     {
+      "type": "commodity-move",
+      "tk": null,
+      "label": "Brent down 5.5% today",
+      "d1": -5.5,
+      "date": "2026-12-23"
+    },
+    {
+      "type": "commodity-move",
+      "tk": null,
+      "label": "NatGas down 11.7% today",
+      "d1": -11.7,
+      "date": "2026-12-23"
+    },
+    {
       "type": "equity-move",
       "tk": "VGAS",
       "label": "VGAS ▼ 19.3%",
       "d1": -19.3,
+      "date": "2026-12-23"
+    },
+    {
+      "type": "equity-move",
+      "tk": "8358.TWO",
+      "label": "8358.TWO ▼ 9.9%",
+      "d1": -9.9,
+      "date": "2026-12-23"
+    },
+    {
+      "type": "equity-move",
+      "tk": "2383.TW",
+      "label": "2383.TW ▼ 8.8%",
+      "d1": -8.8,
+      "date": "2026-12-23"
+    },
+    {
+      "type": "equity-move",
+      "tk": "6213.TW",
+      "label": "6213.TW ▼ 10.0%",
+      "d1": -10.0,
       "date": "2026-12-23"
     },
     {
@@ -24,9 +59,9 @@
     {
       "type": "entry-window",
       "tk": "LYC.AX",
-      "label": "LYC.AX -26.0% below 52w high — entry window (insulated)",
-      "dd": -26.0,
-      "r1y": 30.1,
+      "label": "LYC.AX -26.1% below 52w high — entry window (insulated)",
+      "dd": -26.1,
+      "r1y": 29.9,
       "date": "2026-12-23"
     },
     {
@@ -104,17 +139,17 @@
     {
       "type": "entry-window",
       "tk": "5706.JP",
-      "label": "5706.JP -77.1% below 52w high — entry window (insulated)",
-      "dd": -77.1,
-      "r1y": -30.3,
+      "label": "5706.JP -77.4% below 52w high — entry window (insulated)",
+      "dd": -77.4,
+      "r1y": -31.2,
       "date": "2026-12-23"
     },
     {
       "type": "entry-window",
       "tk": "8358.TWO",
-      "label": "8358.TWO -66.3% below 52w high — entry window (insulated)",
-      "dd": -66.3,
-      "r1y": -6.3,
+      "label": "8358.TWO -68.6% below 52w high — entry window (insulated)",
+      "dd": -68.6,
+      "r1y": -12.9,
       "date": "2026-12-23"
     },
     {
@@ -176,9 +211,9 @@
     {
       "type": "entry-window",
       "tk": "PLS.AX",
-      "label": "PLS.AX -57.9% below 52w high — entry window (insulated)",
-      "dd": -57.9,
-      "r1y": -31.1,
+      "label": "PLS.AX -57.8% below 52w high — entry window (insulated)",
+      "dd": -57.8,
+      "r1y": -30.9,
       "date": "2026-12-23"
     },
     {
@@ -224,9 +259,9 @@
     {
       "type": "entry-window",
       "tk": "ERA.PA",
-      "label": "ERA.PA -81.0% below 52w high — entry window (insulated)",
-      "dd": -81.0,
-      "r1y": -68.7,
+      "label": "ERA.PA -79.7% below 52w high — entry window (insulated)",
+      "dd": -79.7,
+      "r1y": -67.0,
       "date": "2026-12-23"
     },
     {
@@ -248,9 +283,9 @@
     {
       "type": "entry-window",
       "tk": "ILU.AX",
-      "label": "ILU.AX -22.3% below 52w high — entry window (insulated)",
-      "dd": -22.3,
-      "r1y": 15.6,
+      "label": "ILU.AX -23.3% below 52w high — entry window (insulated)",
+      "dd": -23.3,
+      "r1y": 14.2,
       "date": "2026-12-23"
     },
     {
@@ -264,25 +299,25 @@
     {
       "type": "entry-window",
       "tk": "AMG.AS",
-      "label": "AMG.AS -48.2% below 52w high — entry window (insulated)",
-      "dd": -48.2,
-      "r1y": -19.2,
+      "label": "AMG.AS -45.3% below 52w high — entry window (insulated)",
+      "dd": -45.3,
+      "r1y": -15.5,
       "date": "2026-12-23"
     },
     {
       "type": "entry-window",
       "tk": "THS.L",
-      "label": "THS.L -39.6% below 52w high — entry window (insulated)",
-      "dd": -39.6,
-      "r1y": -21.9,
+      "label": "THS.L -40.0% below 52w high — entry window (insulated)",
+      "dd": -40.0,
+      "r1y": -27.2,
       "date": "2026-12-23"
     },
     {
       "type": "entry-window",
       "tk": "ORBIA.MX",
-      "label": "ORBIA.MX -27.0% below 52w high — entry window (insulated)",
-      "dd": -27.0,
-      "r1y": 12.5,
+      "label": "ORBIA.MX -26.8% below 52w high — entry window (insulated)",
+      "dd": -26.8,
+      "r1y": 12.1,
       "date": "2026-12-23"
     },
     {
