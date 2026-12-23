@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-22T02:46:41+00:00",
+    "as_of": "2026-12-23T01:31:20+00:00",
     "note": "Equal-weight, price-only, local currency. No rebalancing, dividends or FX conversion.",
     "retrospective_warning": "The trailing table measures how TODAY'S universe performed in the past. It describes COMPOSITION, not forecasting skill, because the conviction and froth tags did not exist for most of that window and 21 of the 71 names were added on 2026-08-05. Only the since-inception tracks test the framework."
   },
@@ -55,7 +55,7 @@
         {
           "label": "Insulated (froth 1)",
           "n": 19,
-          "si": -12.2
+          "si": -13.3
         },
         {
           "label": "High froth (froth 3)",
@@ -98,16 +98,16 @@
   "retrospective": {
     "label": "Retrospective composition — NOT a track record",
     "mean": {
-      "1m": 11.5,
-      "3m": -10.3,
-      "6m": -10.7,
-      "1y": 14.0
+      "1m": 12.6,
+      "3m": -10.2,
+      "6m": -10.6,
+      "1y": 13.5
     },
     "median": {
-      "1m": 9.4,
-      "3m": -8.9,
-      "6m": -11.5,
-      "1y": 12.1
+      "1m": 9.8,
+      "3m": -8.1,
+      "6m": -11.1,
+      "1y": 12.0
     },
     "top_contributor": {
       "1m": {
@@ -121,14 +121,14 @@
         "contribution_pp": 0.1
       },
       "6m": {
-        "ticker": "6213.TW",
-        "ret": 63.6,
-        "contribution_pp": 0.3
+        "ticker": "VLO",
+        "ret": 50.0,
+        "contribution_pp": 0.2
       },
       "1y": {
         "ticker": "6213.TW",
-        "ret": 303.4,
-        "contribution_pp": 1.4
+        "ret": 263.5,
+        "contribution_pp": 1.2
       }
     },
     "benchmarks": {
@@ -164,5 +164,5 @@
       }
     }
   },
-  "as_of": "2026-12-22"
+  "as_of": "2026-12-23"
 }
