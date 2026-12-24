@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "as_of": "2026-12-23T21:03:52+00:00",
-    "mode": "light",
-    "coverage": "0/0 scanned this pass",
+    "as_of": "2026-12-24T01:40:10+00:00",
+    "mode": "full",
+    "coverage": "226/226 scanned this pass",
     "note": "Earnings dates and consensus come from Yahoo Finance and are often estimated rather than company-confirmed — treat them as approximate until the company confirms. Release timing is derived from the earnings timestamp against exchange local hours; where the timestamp is date-only it is labelled time unconfirmed rather than guessed. Policy and catalyst entries are hand-dated in the research files."
   },
   "events": [
@@ -195,18 +195,6 @@
     },
     {
       "type": "earnings",
-      "tk": "6301.JP",
-      "name": "Komatsu",
-      "d": "2027-01-28",
-      "release": {
-        "when": "post",
-        "label": "AFTER THE CLOSE · 19:00 JST",
-        "iso": "2027-01-28T10:00+00:00",
-        "tz": "Asia/Tokyo"
-      }
-    },
-    {
-      "type": "earnings",
       "tk": "6305.JP",
       "name": "Hitachi Construction Machinery",
       "d": "2027-01-28",
@@ -291,18 +279,6 @@
     },
     {
       "type": "earnings",
-      "tk": "KMTUY",
-      "name": "Komatsu",
-      "d": "2027-01-28",
-      "release": {
-        "when": "pre",
-        "label": "BEFORE THE OPEN · 05:00 EST",
-        "iso": "2027-01-28T10:00+00:00",
-        "tz": "America/New_York"
-      }
-    },
-    {
-      "type": "earnings",
       "tk": "NOK",
       "name": "Nokia (ex-Infinera)",
       "d": "2027-01-28",
@@ -351,12 +327,38 @@
     },
     {
       "type": "earnings",
+      "tk": "6301.JP",
+      "name": "Komatsu",
+      "d": "2027-01-29",
+      "release": {
+        "when": "post",
+        "label": "AFTER THE CLOSE · 19:00 JST",
+        "iso": "2027-01-29T10:00+00:00",
+        "tz": "Asia/Tokyo"
+      }
+    },
+    {
+      "type": "earnings",
       "tk": "APD",
       "name": "Air Products",
       "d": "2027-01-29",
       "release": {
-        "when": "unknown",
-        "label": "time unconfirmed"
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 08:30 EST",
+        "iso": "2027-01-29T13:30+00:00",
+        "tz": "America/New_York"
+      }
+    },
+    {
+      "type": "earnings",
+      "tk": "KMTUY",
+      "name": "Komatsu",
+      "d": "2027-01-29",
+      "release": {
+        "when": "pre",
+        "label": "BEFORE THE OPEN · 05:00 EST",
+        "iso": "2027-01-29T10:00+00:00",
+        "tz": "America/New_York"
       }
     },
     {
