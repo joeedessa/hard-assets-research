@@ -1,15 +1,15 @@
 {
   "_meta": {
-    "as_of": "2026-12-30T14:43:58+00:00",
+    "as_of": "2026-12-30T19:56:03+00:00",
     "bar": "Only events likely to change an allocation decision today. Market-structure signals are computed from prices and are facts; headline-derived signals are parsed text and are marked unverified. Most days this page should be empty — that is the design.",
     "checks": [
-      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 2/223 down 5%, sector -0.7%",
-      "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 3/223 up 5%, sector -0.7%",
+      "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 4/222 down 5%, sector -2.1%",
+      "Reflex melt-up (≥25% of universe +5%+ while the sector is +4%+): 12/222 up 5%, sector -2.1%",
       "Single-name collapse (any holding −12%+ in a session): 1 found",
-      "Conviction-3 divergence (±8%+ versus the -0.2% universe median): 0 found",
-      "Tracked commodity ±5%+ in a session: 1 of 11 moved",
-      "Spot-versus-equity divergence (>4pt gap on 6 pairs): 1 found",
-      "USD (DXY) ±1%+ in a session: +0.00%",
+      "Conviction-3 divergence (±8%+ versus the -0.5% universe median): 0 found",
+      "Tracked commodity ±5%+ in a session: 0 of 4 moved",
+      "Spot-versus-equity divergence (>4pt gap on 6 pairs): 0 found",
+      "USD (DXY) ±1%+ in a session: +0.10%",
       "Curve flip into backwardation (front above deferred): 0 of 1 pair flipped",
       "Producer-country FX ±1.5%+ (5 pairs tracked): 0 moved",
       "Headline scan across 7 severity categories (3-day window, 8 for solvency/macro/catastrophe): 51 read, 2 outside their window, 0 excluded as undated"
@@ -27,37 +27,6 @@
       "action": "Insulated names are involved (NVX.AX). Weakness here is opportunity, not information.",
       "tk": [
         "NVX.AX"
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "sev": "high",
-      "cat": "commodity",
-      "measured": true,
-      "t": "NatGas -10.4% in a session",
-      "ev": "Spot/futures move computed from today's close.",
-      "stance": "REVIEW",
-      "action": "The underlying moved -10.4% while the equities did their own thing. Check whether the equity complex has followed — divergence is the signal, not the move.",
-      "tk": [],
-      "date": "2026-12-30"
-    },
-    {
-      "sev": "medium",
-      "cat": "spot-equity-divergence",
-      "measured": true,
-      "t": "NatGas -10.4% but its equities -0.0% — a +10.4pt gap",
-      "ev": "Median of 10 ng holdings against the underlying.",
-      "stance": "MONITOR",
-      "action": "Equities and the underlying have decoupled. Either the equity market is pricing something the spot is not, or it is wrong — worth knowing which.",
-      "tk": [
-        "LNG",
-        "VGAS",
-        "KMI",
-        "ET",
-        "EQT",
-        "AR",
-        "WMB",
-        "SLNG"
       ],
       "date": "2026-12-30"
     }
