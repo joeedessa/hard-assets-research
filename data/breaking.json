@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2027-01-01T21:57:17+00:00",
+    "as_of": "2027-01-02T02:06:18+00:00",
     "bar": "Only events likely to change an allocation decision today. Market-structure signals are computed from prices and are facts; headline-derived signals are parsed text and are marked unverified. Most days this page should be empty — that is the design.",
     "checks": [
       "Deleveraging signature (≥25% of universe −5%+ while the sector is −3%+): 4/222 down 5%, sector +7.3%",
@@ -12,7 +12,7 @@
       "USD (DXY) ±1%+ in a session: +0.40%",
       "Curve flip into backwardation (front above deferred): 0 of 1 pair flipped",
       "Producer-country FX ±1.5%+ (5 pairs tracked): 0 moved",
-      "Headline scan across 7 severity categories (3-day window, 8 for solvency/macro/catastrophe): 48 read, 2 outside their window, 0 excluded as undated"
+      "Headline scan across 7 severity categories (3-day window, 8 for solvency/macro/catastrophe): 48 read, 3 outside their window, 0 excluded as undated"
     ]
   },
   "state": "critical",
@@ -28,7 +28,7 @@
       "tk": [
         "MNTK"
       ],
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "sev": "high",
@@ -39,7 +39,24 @@
       "stance": "MONITOR",
       "action": "The underlying moved +7.3% while the equities did their own thing. Check whether the equity complex has followed — divergence is the signal, not the move.",
       "tk": [],
-      "date": "2027-01-01"
+      "date": "2027-01-02"
+    },
+    {
+      "sev": "high",
+      "cat": "policy-shock",
+      "measured": false,
+      "t": "Japan funds seabed rare-earth push as China tightens mineral export controls - dukagjini.com",
+      "ev": "Headline from dukagjini.com, 7.3. Parsed text — not independently verified.",
+      "stance": "MONITOR",
+      "action": "Affected names are lower-conviction; watch rather than act. This is a parsed headline, not a datapoint — confirm before acting.",
+      "tk": [
+        "MIN.AX"
+      ],
+      "src": {
+        "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjBCMS0xeG9jbDJiYjF6Qm53R05fT0Q4dVJCaXpSNFU4NlUtcnd5VkZiZlMzTUNYbFBNNlcyUmZFSG5IaUMzYVhwNHhGM0ZLa2NfZndzemhYVE9VbkZUTnI1TU1hcUR3TE5QYlYzWTNVNG8wZXFMaThLN2Y2UmVhcW9lc3A4ejVRampLZVBJWlRfU1dmVTFJLVAtNXVmancz?oc=5",
+        "s": "dukagjini.com"
+      },
+      "date": "2027-01-02"
     }
   ]
 }
